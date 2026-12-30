@@ -115,7 +115,7 @@ require_once __DIR__ . '/includes/header.php';
     <p class="bd-hero-trust reveal-up"><span aria-hidden="true">&check;</span> FULL-CYCLE IT SERVICES // 100% TRANSPARENT ROADMAPS // DEDICATED TECH LEADS</p>
   </div>
 
-      <!-- Rich Interactive 3D Hero Composition -->
+      <!--   Rich Interactive 3D Hero Composition -->
       <div class="hero-stage" id="hero-3d-stage" aria-hidden="true">
         <div class="hero-3d-scene" data-hero-scene>
           <div class="geo-shape geo-ring-outer" data-depth="12"></div>

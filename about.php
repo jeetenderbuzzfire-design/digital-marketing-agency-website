@@ -19,7 +19,7 @@ $bodyPage = 'about';
 require_once __DIR__ . '/includes/header.php';
 ?>
 
-<!-- PAGE HEADER HERO -->
+<!-- PAGE HEADER   HERO -->
 <section class="page-hero page-hero-split" id="aboutHero">
   <div class="hero-atmosphere hero-atmosphere-subtle" aria-hidden="true">
     <span class="hero-particles"></span>
