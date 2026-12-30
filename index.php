@@ -52,14 +52,6 @@ if ($reqPath !== null) {
 $pageTitle = 'BusinessDoctor — Enterprise IT Solutions & Digital Growth Firm';
 $pageDescription = 'BusinessDoctor engineers custom web and software applications, executes high-ROI performance marketing, designs distinctive brand systems, and scales enterprise e-commerce.';
 
-$featuredCases = [];
-try {
-  $pdo = Database::getConnection();
-  $stmt = $pdo->query("SELECT * FROM case_studies WHERE is_featured = 1 AND status = 'published' AND is_deleted = 0 ORDER BY sort_order ASC, id DESC LIMIT 3");
-  $featuredCases = $stmt->fetchAll();
-} catch (Exception $e) {
-}
-
 $insightsList = [];
 try {
   $pdo = Database::getConnection();
@@ -72,7 +64,6 @@ $practices = getPracticeAreas();
 
 $bodyPage = 'home';
 
-$homeCaseImages = ['case-fintech-ppc.jpg', 'case-ecommerce-luxury.jpg', 'case-marketplace-b2b.jpg'];
 $homeBlogImages = ['blog-web-performance.jpg', 'blog-uiux-branding.jpg', 'blog-speed-architecture.jpg'];
 $homeImageFor = static function (array $row, string $fallback): string {
     $img = trim((string) ($row['featured_image'] ?? ''));
@@ -657,6 +648,7 @@ require_once __DIR__ . '/includes/header.php';
     <p class="section-kicker reveal-up">OUR APPROACH</p>
     <h2 class="display-heading reveal-up">A strong approach &amp; <em>for business growth</em></h2>
   </div>
+  <div class="approach-layout">
   <div class="approach-header-grid">
     <div>
       <p class="body-large reveal-up">We work according to what you need and what your brand needs. We inspect your business, customise a plan and
@@ -689,6 +681,7 @@ require_once __DIR__ . '/includes/header.php';
         </div>
       </article>
     <?php endforeach; ?>
+  </div>
   </div>
 </section>
 
@@ -726,39 +719,6 @@ require_once __DIR__ . '/includes/header.php';
       <p>Our goal is maximum utilisation of your advertising budget and to reduce unnecessary ad spending. We make
         sure that your ad reaches the right audience through smart, data driven strategies and continuous campaigns.</p>
     </article>
-  </div>
-</section>
-
-<!-- CASE STUDIES -->
-<section class="section case-studies-section bg-ambient-shapes" id="case-studies">
-  <div class="section-header">
-    <p class="section-kicker reveal-up">PROOF OF WORK</p>
-    <h2 class="display-heading heading-gradient reveal-up">Real Client Stories and <em>Digital Business Success Experiences</em></h2>
-    <p class="body-large case-studies-intro reveal-up">Explore how BusinessDoctor Online Marketing company in India combines engineering, marketing and digital
-      strategy to solve business challenges and deliver measurable outcomes. Our professional team helps your business
-      to reach its full potential.</p>
-  </div>
-  <?php if (!empty($featuredCases)): ?>
-    <div class="case-study-grid">
-      <?php foreach ($featuredCases as $ci => $case): ?>
-        <article class="case-study-card tilt-card reveal-up">
-          <div class="case-study-visual"><img src="<?= $homeImageFor($case, $homeCaseImages[$ci % 3]) ?>" width="840" height="560" loading="lazy" decoding="async" alt="<?= e($case['cover_image_alt'] ?? $case['title']) ?>"></div>
-          <p class="case-category"><?= e($case['client_industry']) ?></p><span class="case-verified">Verified Case</span>
-          <h3><?= e($case['title']) ?></h3>
-          <div class="case-metric"><span><?= e($case['metric_label']) ?></span><small>Turnaround</small><strong><?= e($case['outcome_metric']) ?></strong><span>Baseline:</span><strong><?= e($case['baseline_metric']) ?></strong></div>
-          <h4>Business Challenge</h4>
-          <p><?= e($case['challenge']) ?></p>
-          <h4>Solution Delivered</h4>
-          <p><?= e($case['prescription']) ?></p>
-          <h4>Outcome Verified</h4>
-          <p><?= e($case['result_description']) ?></p>
-          <a class="text-link" href="<?= getCaseStudyUrl($case['slug']) ?>">View Full Case Study <span>&nearr;</span></a>
-        </article>
-      <?php endforeach; ?>
-    </div>
-  <?php endif; ?>
-  <div class="section-cta-center reveal-up">
-    <a class="bd-cta-btn magnetic" href="/case-studies">Explore All Case Studies <span class="btn-arrow" aria-hidden="true">&nearr;</span></a>
   </div>
 </section>
 
@@ -868,16 +828,22 @@ require_once __DIR__ . '/includes/header.php';
 </section>
 
 <!-- FINAL CTA -->
-<?php
-$ctaEyebrow = 'ACCELERATE YOUR ROADMAP';
-$ctaHeading = 'Ready to Move Your Business Beyond Limitations?';
-$ctaDescription = 'Whether you need a bespoke web application, high-ROI performance marketing campaigns, or comprehensive marketplace management, our senior technical teams are ready to execute.';
-$ctaPrimaryLabel = 'Book a Free Consultation';
-$ctaPrimaryUrl = appUrl('contact');
-$ctaSecondaryLabel = 'Explore All Services';
-$ctaSecondaryUrl = getServicesOverviewUrl();
-require __DIR__ . '/includes/partials/final-cta.php';
-?>
+<section class="contact-banner final-roadmap" id="cta">
+  <div class="banner-orb" aria-hidden="true"></div>
+  <div class="banner-orb-lavender" aria-hidden="true"></div>
+  <p class="section-kicker reveal-up">ACCELERATE YOUR ROADMAP</p>
+  <div class="banner-content reveal-up">
+    <div>
+      <h2>Ready to Move Your Business <em>Beyond Limitations?</em></h2>
+      <p>Whether you need a bespoke web application, high-ROI performance marketing campaigns, or comprehensive
+        marketplace management, our senior technical teams are ready to execute.</p>
+    </div>
+    <div class="final-cta-actions">
+      <a class="banner-cta magnetic" href="<?= appUrl('contact') ?>">Start an Enterprise Project <i>&nearr;</i></a>
+      <a class="final-secondary magnetic" href="<?= getServicesOverviewUrl() ?>">Explore Our Services <span>&nearr;</span></a>
+    </div>
+  </div>
+</section>
 
 <script>
   // Capabilities explorer tabs
