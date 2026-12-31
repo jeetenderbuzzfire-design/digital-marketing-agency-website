@@ -1,6 +1,6 @@
 # The Speed Advantage: How Sub-Second Load Times Drive Search Rankings and Sales
 
-* Original page: https://demo.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation
+* Original page: https://jeet.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation
 * Page type: Blog
 
 ## Summary
@@ -59,8 +59,8 @@ VP of Engineering
 
 Leads digital modernization, Core Web Vitals optimization, and high-performance revenue architecture at BusinessDoctor.
 
-[Consult Author](https://demo.businesdoctor.com/contact)
+[Consult Author](https://jeet.businesdoctor.com/contact)
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation
+https://jeet.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation

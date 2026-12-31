@@ -1,6 +1,6 @@
 # Graphic Design
 
-* Original page: https://demo.businesdoctor.com/service/graphic-design-company-in-india
+* Original page: https://jeet.businesdoctor.com/service/graphic-design-company-in-india
 * Page type: Frequently asked questions
 
 ## Summary
@@ -15,7 +15,7 @@ Creative Design and Branding Agency
 
 BusinessDoctor is a graphic design company in India for businesses that want more than a nice-looking logo. We build brand identities, packaging, print material and social media creatives that earn trust at first glance and push buyers towards one action: contacting you.
 
-[Get a Free Design Quote](https://demo.businesdoctor.com/contact) [Explore Our Services](https://demo.businesdoctor.com/service/graphic-design-company-in-india#services-list)
+[Get a Free Design Quote](https://jeet.businesdoctor.com/contact) [Explore Our Services](https://jeet.businesdoctor.com/service/graphic-design-company-in-india#services-list)
 
 Key Takeaways at a Glance
 
@@ -59,7 +59,7 @@ Choosing the right graphic design company in India fixes this at the root. When 
 
 **Lower Rework Costs:** Print-ready files built correctly the first time, so you avoid wasted reprints.
 
-[Book a Free Consultation](https://demo.businesdoctor.com/contact)
+[Book a Free Consultation](https://jeet.businesdoctor.com/contact)
 
 DESIGN DELIVERY SNAPSHOT WHAT EVERY PROJECT INCLUDES
 
@@ -99,7 +99,7 @@ As a logo design company in India, we create simple, memorable marks that stay s
 
 Business Value A recognisable logo helps customers remember you and recommend you.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### Brand Identity Design
 
@@ -111,7 +111,7 @@ Colours, typography, icons and usage rules in one guide. As a branding agency in
 
 Business Value Consistent branding builds trust and supports fair pricing.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### Brochure and Print Design
 
@@ -123,7 +123,7 @@ Brochures, catalogues and company profiles organised for easy reading and strong
 
 Business Value Clear layouts help buyers decide faster in meetings and exhibitions.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### Packaging Design
 
@@ -135,7 +135,7 @@ Our packaging design services help your product stand out on the shelf and arriv
 
 Business Value Strong packaging helps your product get noticed and picked.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### Social Media Creatives
 
@@ -147,7 +147,7 @@ Posts, carousels and ad banners that match your brand and keep your page looking
 
 Business Value A polished feed builds credibility and supports paid campaigns.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### UI/UX and Web Graphics
 
@@ -159,7 +159,7 @@ Website banners, landing page visuals and app screens designed to guide visitors
 
 Business Value Clear visuals reduce confusion and increase calls, messages and sales.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 FRAMEWORK
 
@@ -357,7 +357,7 @@ TAKE THE NEXT STEP
 
 Tell us about your business and we will suggest the right design approach, timeline and budget, with no obligation. Whether you need a logo, a full brand identity or a year of social media creatives, let BusinessDoctor make your brand look as good as your work deserves. Your competitors are already improving how they look, so the best time to start is today.
 
-[Book Your Free Consultation](https://demo.businesdoctor.com/contact) [Request Free Audit](https://demo.businesdoctor.com/audit)
+[Book Your Free Consultation](https://jeet.businesdoctor.com/contact) [Request Free Audit](https://jeet.businesdoctor.com/audit)
 
 +91 99994 48988
 
@@ -383,4 +383,4 @@ Send Consultation Request
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/service/graphic-design-company-in-india
+https://jeet.businesdoctor.com/service/graphic-design-company-in-india

@@ -19,7 +19,7 @@ Disallow: /*?tag=
 Disallow: /*&tag=
 
 # XML Sitemap
-Sitemap: https://demo.businesdoctor.com/sitemap.xml
+Sitemap: https://jeet.businesdoctor.com/sitemap.xml
 
 # AI & LLM Discovery Manifest
-# LLMs: https://demo.businesdoctor.com/llms.txt
+# LLMs: https://jeet.businesdoctor.com/llms.txt

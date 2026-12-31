@@ -256,7 +256,7 @@ function getPrimaryOrganizationSchema(string $baseUrl = ''): array
         return $cached;
     }
 
-    $baseUrl = 'https://demo.businesdoctor.com';
+    $baseUrl = 'https://jeet.businesdoctor.com';
     $appName = 'BusinessDoctor';
     $legalName = 'BusinessDoctor IT Solutions & Digital Services Private Limited';
     $email = 'sales@businesdoctor.com';
@@ -332,7 +332,7 @@ function getPrimaryOrganizationSchema(string $baseUrl = ''): array
  */
 function generateArticleSchemaGraph(array $article, string $baseUrl = ''): array
 {
-    $baseUrl = 'https://demo.businesdoctor.com';
+    $baseUrl = 'https://jeet.businesdoctor.com';
     $appName = defined('APP_NAME') ? APP_NAME : 'BusinessDoctor';
     $legalName = defined('APP_LEGAL_NAME') ? APP_LEGAL_NAME : 'BusinessDoctor IT Solutions & Digital Services Private Limited';
 
@@ -482,7 +482,7 @@ function renderPageSchemas(?string $pageKey = null, array $contextData = []): st
     }
 
     try {
-        $baseUrl = 'https://demo.businesdoctor.com';
+        $baseUrl = 'https://jeet.businesdoctor.com';
         $appName = defined('APP_NAME') ? APP_NAME : 'BusinessDoctor';
         $output = '';
 
@@ -505,7 +505,7 @@ function renderPageSchemas(?string $pageKey = null, array $contextData = []): st
                 if (is_array($decoded) && json_last_error() === JSON_ERROR_NONE) {
                     $customJson = json_encode($decoded, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
                     $customJson = str_replace(
-                        ['http://127.0.0.1:8000', 'http://localhost:8000', 'https://businessdoctor.com', 'http://businessdoctor.com', 'https://demo.businessdoctor.com', 'http://demo.businessdoctor.com'],
+                        ['http://127.0.0.1:8000', 'http://localhost:8000', 'https://businessdoctor.com', 'http://businessdoctor.com', 'https://demo.businessdoctor.com', 'http://demo.businessdoctor.com', 'https://demo.businesdoctor.com', 'http://demo.businesdoctor.com'],
                         $baseUrl,
                         $customJson
                     );
@@ -538,7 +538,7 @@ function renderPageSchemas(?string $pageKey = null, array $contextData = []): st
             }
 
             $output = str_replace(
-                ['http://127.0.0.1:8000', 'http://localhost:8000', 'https://businessdoctor.com', 'http://businessdoctor.com', 'https://demo.businessdoctor.com', 'http://demo.businessdoctor.com'],
+                ['http://127.0.0.1:8000', 'http://localhost:8000', 'https://businessdoctor.com', 'http://businessdoctor.com', 'https://demo.businessdoctor.com', 'http://demo.businessdoctor.com', 'https://demo.businesdoctor.com', 'http://demo.businesdoctor.com'],
                 $baseUrl,
                 $output
             );
@@ -627,6 +627,8 @@ function renderPageSchemas(?string $pageKey = null, array $contextData = []): st
             'http://businessdoctor.com' => $baseUrl,
             'https://demo.businessdoctor.com' => $baseUrl,
             'http://demo.businessdoctor.com' => $baseUrl,
+            'https://demo.businesdoctor.com' => $baseUrl,
+            'http://demo.businesdoctor.com' => $baseUrl,
             '/services.php' => '/service/digital-marketing-company-in-india',
             '/insights.php' => '/blog',
             '/about.php' => '/about',
@@ -653,7 +655,7 @@ function renderPageSchemas(?string $pageKey = null, array $contextData = []): st
             // Replace dynamic tokens
             $boundJson = str_replace(array_keys($replacements), array_values($replacements), $rawJson);
             $boundJson = str_replace(
-                ['http://127.0.0.1:8000', 'http://localhost:8000', 'https://businessdoctor.com', 'http://businessdoctor.com', 'https://demo.businessdoctor.com', 'http://demo.businessdoctor.com'],
+                ['http://127.0.0.1:8000', 'http://localhost:8000', 'https://businessdoctor.com', 'http://businessdoctor.com', 'https://demo.businessdoctor.com', 'http://demo.businessdoctor.com', 'https://demo.businesdoctor.com', 'http://demo.businesdoctor.com'],
                 $baseUrl,
                 $boundJson
             );
@@ -853,9 +855,9 @@ function renderPageSchemas(?string $pageKey = null, array $contextData = []): st
             }
         }
 
-        // Final sanitation check: enforce https://demo.businesdoctor.com across all outputs
+        // Final sanitation check: enforce https://jeet.businesdoctor.com across all outputs
         $output = str_replace(
-            ['http://127.0.0.1:8000', 'http://localhost:8000', 'https://businessdoctor.com', 'http://businessdoctor.com', 'https://demo.businessdoctor.com', 'http://demo.businessdoctor.com'],
+            ['http://127.0.0.1:8000', 'http://localhost:8000', 'https://businessdoctor.com', 'http://businessdoctor.com', 'https://demo.businessdoctor.com', 'http://demo.businessdoctor.com', 'https://demo.businesdoctor.com', 'http://demo.businesdoctor.com'],
             $baseUrl,
             $output
         );

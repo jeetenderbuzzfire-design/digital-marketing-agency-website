@@ -1,6 +1,6 @@
 # PPC / Paid Ads
 
-* Original page: https://demo.businesdoctor.com/service/ppc-company-in-india
+* Original page: https://jeet.businesdoctor.com/service/ppc-company-in-india
 * Page type: Frequently asked questions
 
 ## Summary
@@ -15,7 +15,7 @@ PPC COMPANY IN INDIA
 
 We are a PPC company in India that runs Google, Meta and LinkedIn ads for brands that want leads and sales, not just clicks. Our team is based in Delhi NCR. We set up your campaigns, fix your tracking and send you a clear report every week. Share your ad account and we will do a free audit and send you a quote.
 
-[Get a Free Audit & Quote](https://demo.businesdoctor.com/contact) [Explore Services](https://demo.businesdoctor.com/service/ppc-company-in-india#services-list)
+[Get a Free Audit & Quote](https://jeet.businesdoctor.com/contact) [Explore Services](https://jeet.businesdoctor.com/service/ppc-company-in-india#services-list)
 
 Google • Meta Google, Meta, LinkedIn - ad platforms we manage
 
@@ -69,7 +69,7 @@ As a Google Ads company in India, we do not stop at the ad. We connect every cam
 
 **Conversion Tracking and CRO:** Server-side CAPI and high-converting landing pages.
 
-[Get a Free Audit & Quote](https://demo.businesdoctor.com/contact)
+[Get a Free Audit & Quote](https://jeet.businesdoctor.com/contact)
 
 PPC PERFORMANCE TELEMETRY CAMPAIGNS MONITORED LIVE
 
@@ -381,7 +381,7 @@ TAKE THE NEXT STEP
 
 Share your ad account and we will do a free audit and send you a quote. Our team is based in Delhi NCR and ready to scale your campaigns.
 
-[Get a Free Audit & Quote](https://demo.businesdoctor.com/contact) [Request Account Audit](https://demo.businesdoctor.com/audit)
+[Get a Free Audit & Quote](https://jeet.businesdoctor.com/contact) [Request Account Audit](https://jeet.businesdoctor.com/audit)
 
 +91 99994 48988
 
@@ -407,4 +407,4 @@ Send Consultation Request
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/service/ppc-company-in-india
+https://jeet.businesdoctor.com/service/ppc-company-in-india

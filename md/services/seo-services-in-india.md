@@ -1,6 +1,6 @@
 # SEO
 
-* Original page: https://demo.businesdoctor.com/service/seo-services-in-india
+* Original page: https://jeet.businesdoctor.com/service/seo-services-in-india
 * Page type: Frequently asked questions
 
 ## Summary
@@ -15,7 +15,7 @@ SEO COMPANY IN INDIA
 
 Boost your online presence and improve the search visibility of your business with a reliable SEO company in India. At Business Doctor, we deliver skilled seo services in India that help your business achieve consistent growth and attract suitable traffic. We build our seo strategy according to your business goals and the specific audience you want to target, and generate organic traffic. At Business Doctor, we offer a complete Seo solution for your business, including technical seo, on page seo, off page seo, local seo service, keyword strategy, and quality link building that help your business grow and build a strong online presence.
 
-[Get a Free Consultation](https://demo.businesdoctor.com/contact) [Explore Our Services](https://demo.businesdoctor.com/service/seo-services-in-india#services-list)
+[Get a Free Consultation](https://jeet.businesdoctor.com/contact) [Explore Our Services](https://jeet.businesdoctor.com/service/seo-services-in-india#services-list)
 
 KEY TAKEAWAYS
 
@@ -51,7 +51,7 @@ The Digital landscape is very competitive in India, with many businesses competi
 
 **Local and National Visibility –** We also work on improving your visibility in Delhi NCR (Gurugram & Noida) and provide opportunities to reach your business to the right audiences.
 
-[Schedule Diagnostic Call](https://demo.businesdoctor.com/contact)
+[Schedule Diagnostic Call](https://jeet.businesdoctor.com/contact)
 
 GROWTH DIAGNOSTIC ENGINE LIVE CAMPAIGN MONITOR
 
@@ -93,7 +93,7 @@ Schema markup implementation
 
 Business Value: **A faster, crawlable site that ranks more pages.**
 
-[Inquire About This Service](https://demo.businesdoctor.com/contact)
+[Inquire About This Service](https://jeet.businesdoctor.com/contact)
 
 ### Local SEO Services in India
 
@@ -107,7 +107,7 @@ Review generation strategy
 
 Business Value: **More calls, walk-ins, and direction requests.**
 
-[Inquire About This Service](https://demo.businesdoctor.com/contact)
+[Inquire About This Service](https://jeet.businesdoctor.com/contact)
 
 ### On-Page SEO Services
 
@@ -121,7 +121,7 @@ Quality internal linking through different pages of the website
 
 Business Value: **Improve website visibility in search engine**
 
-[Inquire About This Service](https://demo.businesdoctor.com/contact)
+[Inquire About This Service](https://jeet.businesdoctor.com/contact)
 
 ### E-commerce & Enterprise SEO
 
@@ -135,7 +135,7 @@ Programmatic page templates
 
 Business Value: **Revenue growth without adding ad spend.**
 
-[Inquire About This Service](https://demo.businesdoctor.com/contact)
+[Inquire About This Service](https://jeet.businesdoctor.com/contact)
 
 ### Off-Page SEO Services
 
@@ -149,7 +149,7 @@ Studying your competitors and creating a strategy
 
 Business Value: **Building high domain authority of website**
 
-[Inquire About This Service](https://demo.businesdoctor.com/contact)
+[Inquire About This Service](https://jeet.businesdoctor.com/contact)
 
 ### SEO Content Optimisation
 
@@ -163,7 +163,7 @@ Seo friendly content
 
 Business Value: **Relevant content for users**
 
-[Inquire About This Service](https://demo.businesdoctor.com/contact)
+[Inquire About This Service](https://jeet.businesdoctor.com/contact)
 
 STRUCTURED EXECUTION TIMELINE
 
@@ -405,7 +405,7 @@ TAKE THE NEXT STEP
 
 Schedule a comprehensive growth diagnostic call. Our senior marketing architects will audit your current ad accounts, technical SEO health, and conversion funnel.
 
-[Get a Free Consultation](https://demo.businesdoctor.com/contact) [Request Digital Audit](https://demo.businesdoctor.com/audit)
+[Get a Free Consultation](https://jeet.businesdoctor.com/contact) [Request Digital Audit](https://jeet.businesdoctor.com/audit)
 
 +91 99994 48988
 
@@ -431,4 +431,4 @@ Send Consultation Request
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/service/seo-services-in-india
+https://jeet.businesdoctor.com/service/seo-services-in-india

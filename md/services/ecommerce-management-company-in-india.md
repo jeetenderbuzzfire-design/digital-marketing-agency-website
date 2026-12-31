@@ -1,6 +1,6 @@
 # Ecommerce Management
 
-* Original page: https://demo.businesdoctor.com/service/ecommerce-management-company-in-india
+* Original page: https://jeet.businesdoctor.com/service/ecommerce-management-company-in-india
 * Page type: Frequently asked questions
 
 ## Summary
@@ -15,7 +15,7 @@ ECOMMERCE MANAGEMENT COMPANY IN INDIA
 
 Running an online store takes more hours than most owners expect. BusinessDoctor is an ecommerce management company in India that takes over the daily work like your website, listings, ads, orders and marketplace accounts. You focus on your product. We focus on making every sale count. No big promises, just steady work, clear reports and real profit at the end of the month.
 
-[Get a Free Consultation](https://demo.businesdoctor.com/contact) [Explore Our Services](https://demo.businesdoctor.com/service/ecommerce-management-company-in-india#services-list)
+[Get a Free Consultation](https://jeet.businesdoctor.com/contact) [Explore Our Services](https://jeet.businesdoctor.com/service/ecommerce-management-company-in-india#services-list)
 
 What You Get With Us
 
@@ -55,7 +55,7 @@ As an ecommerce management agency based in Delhi we will identify the issue caus
 
 We won't use any complex terms or confusing charts. You will always understand exactly what we have done, why and what has changed.
 
-[Get a Free Consultation](https://demo.businesdoctor.com/contact)
+[Get a Free Consultation](https://jeet.businesdoctor.com/contact)
 
 ECOMMERCE OPERATIONS TELEMETRY DAILY OPERATIONS ACTIVE
 
@@ -361,7 +361,7 @@ TAKE THE NEXT STEP
 
 Talk to an ecommerce management company in India that does the work, not just the planning. Pick an ecommerce management company in India and you can call us or meet us the same day.
 
-[Get a Free Consultation](https://demo.businesdoctor.com/contact) [Request Digital Audit](https://demo.businesdoctor.com/audit)
+[Get a Free Consultation](https://jeet.businesdoctor.com/contact) [Request Digital Audit](https://jeet.businesdoctor.com/audit)
 
 +91 99994 48988
 
@@ -387,4 +387,4 @@ Send Consultation Request
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/service/ecommerce-management-company-in-india
+https://jeet.businesdoctor.com/service/ecommerce-management-company-in-india

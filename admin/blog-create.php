@@ -660,7 +660,7 @@ require_once __DIR__ . '/includes/header.php';
 
         <div class="adm-form-group">
           <label class="adm-label" for="canonicalUrl">Canonical URL</label>
-          <input type="url" id="canonicalUrl" name="canonical_url" value="<?= e($canonicalUrl) ?>" class="adm-input" placeholder="https://demo.businesdoctor.com/blog/article-slug">
+          <input type="url" id="canonicalUrl" name="canonical_url" value="<?= e($canonicalUrl) ?>" class="adm-input" placeholder="https://jeet.businesdoctor.com/blog/article-slug">
           <div class="adm-hint">Overrides default self-referencing canonical URL if syndicating or cross-posting.</div>
         </div>
 
@@ -679,7 +679,7 @@ require_once __DIR__ . '/includes/header.php';
           <div style="font-size: 0.78rem; font-weight: 600; color: var(--adm-text-dim); margin-bottom: 0.4rem;">Google Search Preview:</div>
           <div class="adm-serp-preview">
             <div class="adm-serp-title" id="serpTitlePreview">BusinessDoctor Tech Perspective</div>
-            <div class="adm-serp-url" id="serpUrlPreview">https://demo.businesdoctor.com/blog/article-slug</div>
+            <div class="adm-serp-url" id="serpUrlPreview">https://jeet.businesdoctor.com/blog/article-slug</div>
             <div class="adm-serp-desc" id="serpDescPreview">Engineering architecture and digital growth frameworks authored by BusinessDoctor.</div>
           </div>
         </div>
@@ -1406,7 +1406,7 @@ function copyRecommendedSchema() {
 
 // Build and render the Recommended Schema.org JSON-LD dynamically
 function updateLiveRecommendedSchema() {
-  const baseUrl = 'https://demo.businesdoctor.com';
+  const baseUrl = 'https://jeet.businesdoctor.com';
   const title = (document.getElementById('blogTitle') ? document.getElementById('blogTitle').value.trim() : '') || 'Insight Article Title';
   const slug = (document.getElementById('blogSlug') ? document.getElementById('blogSlug').value.trim() : '') || 'article-slug';
   const canonicalField = document.getElementById('canonicalUrl') ? document.getElementById('canonicalUrl').value.trim() : '';

@@ -1,6 +1,6 @@
 # Marketplace Management & ROAS Scaling: 4.6x Ad Return for Apex Industrial
 
-* Original page: https://demo.businesdoctor.com/case-studies/multichannel-retail-marketplace-dominance
+* Original page: https://jeet.businesdoctor.com/case-studies/multichannel-retail-marketplace-dominance
 * Page type: Blog
 
 ## Summary
@@ -9,9 +9,9 @@ Apex Industrial was losing Buy Box share on Amazon and Flipkart due to unauthori
 
 ## Content
 
-[← ALL CASE STUDIES](https://demo.businesdoctor.com/case-studies) / Industrial Equipment & B2B Retail E-Commerce & Marketplace Management
+[← ALL CASE STUDIES](https://jeet.businesdoctor.com/case-studies) / Industrial Equipment & B2B Retail E-Commerce & Marketplace Management
 
-[.md Endpoint ↗](https://demo.businesdoctor.com/case-studies/multichannel-retail-marketplace-dominance.md)
+[.md Endpoint ↗](https://jeet.businesdoctor.com/case-studies/multichannel-retail-marketplace-dominance.md)
 
 # Marketplace Management & ROAS Scaling: 4.6x Ad Return for Apex Industrial
 
@@ -113,26 +113,26 @@ Buy Box possession stabilized at 94%. Blended advertising return climbed from 1.
 
 Luxury D2C & Apparel
 
-#### [Custom E-Commerce Architecture: Sub-Second Load & 162% Revenue Surge for AURA Atelier](https://demo.businesdoctor.com/case-studies/d2c-apparel-vital-infrastructure-overhaul)
+#### [Custom E-Commerce Architecture: Sub-Second Load & 162% Revenue Surge for AURA Atelier](https://jeet.businesdoctor.com/case-studies/d2c-apparel-vital-infrastructure-overhaul)
 
 AURA Atelier suffered heavy cart abandonment on mobile devices due to an outdated, plugin-heavy theme with 4.8-second...
 
-[Examine Case Study →](https://demo.businesdoctor.com/case-studies/d2c-apparel-vital-infrastructure-overhaul)
+[Examine Case Study →](https://jeet.businesdoctor.com/case-studies/d2c-apparel-vital-infrastructure-overhaul)
 
 Enterprise FinTech SaaS
 
-#### [Scaling B2B Acquisition: 240% Demo Booking Growth for PayGuard](https://demo.businesdoctor.com/case-studies/fintech-saas-funnel-resuscitation)
+#### [Scaling B2B Acquisition: 240% Demo Booking Growth for PayGuard](https://jeet.businesdoctor.com/case-studies/fintech-saas-funnel-resuscitation)
 
 PayGuard was burning $85,000 monthly across Google Ads and LinkedIn without generating qualified enterprise demos. Th...
 
-[Examine Case Study →](https://demo.businesdoctor.com/case-studies/fintech-saas-funnel-resuscitation)
+[Examine Case Study →](https://jeet.businesdoctor.com/case-studies/fintech-saas-funnel-resuscitation)
 
 ## Ready to Eliminate Critical Friction in Your Enterprise?
 
 Partner directly with our senior digital strategists and technical architects. We will conduct an end-to-end diagnostic audit of your systems.
 
-[Request Diagnostic Audit](https://demo.businesdoctor.com/audit) [Schedule Discovery Session](https://demo.businesdoctor.com/contact)
+[Request Diagnostic Audit](https://jeet.businesdoctor.com/audit) [Schedule Discovery Session](https://jeet.businesdoctor.com/contact)
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/case-studies/multichannel-retail-marketplace-dominance
+https://jeet.businesdoctor.com/case-studies/multichannel-retail-marketplace-dominance

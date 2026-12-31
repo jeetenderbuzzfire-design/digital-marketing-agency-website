@@ -2,49 +2,49 @@
 
 > BusinesDoctor is an IT solutions and digital growth company providing custom web and software development, digital marketing, UI/UX design, e-commerce and marketplace management, creative production, cloud solutions, and IT consulting for businesses.
 
-Website: https://demo.businesdoctor.com/
+Website: https://jeet.businesdoctor.com/
 
 This index links to Markdown versions intended for AI/LLM consumption. Listed URLs are based on pages discovered on the published website.
 
 ## Home
 
-- [BusinesDoctor — Enterprise IT Solutions & Digital Growth](https://demo.businesdoctor.com/): BusinesDoctor brings together custom technology engineering, performance marketing, design, and marketplace operations to help businesses improve digital performance and scale.
+- [BusinesDoctor — Enterprise IT Solutions & Digital Growth](https://jeet.businesdoctor.com/): BusinesDoctor brings together custom technology engineering, performance marketing, design, and marketplace operations to help businesses improve digital performance and scale.
 
 ## Company
 
-- [About BusinesDoctor](https://demo.businesdoctor.com/about): Learn about BusinesDoctor's philosophy, operating standards, mission, vision, leadership, and integrated approach to technology and digital growth.
-- [Contact BusinesDoctor](https://demo.businesdoctor.com/contact): Contact the team for project proposals, technical consultations, digital growth requirements, and enterprise enquiries.
+- [About BusinesDoctor](https://jeet.businesdoctor.com/about): Learn about BusinesDoctor's philosophy, operating standards, mission, vision, leadership, and integrated approach to technology and digital growth.
+- [Contact BusinesDoctor](https://jeet.businesdoctor.com/contact): Contact the team for project proposals, technical consultations, digital growth requirements, and enterprise enquiries.
 
 ## Services
 
-- [IT Services — BusinesDoctor](https://demo.businesdoctor.com/service/digital-marketing-company-in-india): Overview of BusinesDoctor's digital marketing and technology services for businesses, including social media optimization, local search, paid advertising, e-commerce, design, SEO, creative production, and web development.
-- [SMO — Social Media Optimization](https://demo.businesdoctor.com/service/smo-company-in-india): Social profile and bio optimization, content planning, brand consistency, community engagement, and organic social reach.
-- [Google Business Profile Management](https://demo.businesdoctor.com/service/google-business-profile-company-in-india): Google Business Profile setup, verification, local search visibility, Maps optimization, review management, and local lead generation.
-- [PPC / Paid Ads](https://demo.businesdoctor.com/service/ppc-company-in-india): Paid advertising campaigns across Google Search, Performance Max, Meta, YouTube, and LinkedIn, with conversion tracking and campaign optimization.
-- [Ecommerce Management](https://demo.businesdoctor.com/service/ecommerce-management-company-in-india): Amazon, Flipkart, and Shopify marketplace operations, catalogue optimization, A+ content, sponsored campaigns, and Buy Box management.
-- [Graphic Design](https://demo.businesdoctor.com/service/graphic-design-company-in-india): Corporate identity, logo systems, brand guidelines, marketing creatives, pitch decks, brochures, and visual communication.
-- [SEO Services in India](https://demo.businesdoctor.com/service/seo-services-in-india): Technical SEO, on-page optimization, Core Web Vitals, content architecture, link building, and structured data implementation.
-- [Social Media Marketing](https://demo.businesdoctor.com/service/social-media-marketing-company-in-india): Social media strategy, editorial calendars, community management, influencer coordination, paid social campaigns, and audience engagement.
-- [Product Photography](https://demo.businesdoctor.com/service/product-photography-company-in-india): Commercial and e-commerce product photography, lifestyle shoots, 360-degree product imagery, retouching, and marketplace-ready visuals.
-- [Video Editing](https://demo.businesdoctor.com/service/video-editing-company-in-india): Reels and Shorts editing, corporate videos, product videos, motion graphics, colour grading, and performance-focused video creatives.
-- [Web Development](https://demo.businesdoctor.com/service/web-development-company-in-india): Custom business websites, web applications, client portals, secure database solutions, and performance-focused web development.
+- [IT Services — BusinesDoctor](https://jeet.businesdoctor.com/service/digital-marketing-company-in-india): Overview of BusinesDoctor's digital marketing and technology services for businesses, including social media optimization, local search, paid advertising, e-commerce, design, SEO, creative production, and web development.
+- [SMO — Social Media Optimization](https://jeet.businesdoctor.com/service/smo-company-in-india): Social profile and bio optimization, content planning, brand consistency, community engagement, and organic social reach.
+- [Google Business Profile Management](https://jeet.businesdoctor.com/service/google-business-profile-company-in-india): Google Business Profile setup, verification, local search visibility, Maps optimization, review management, and local lead generation.
+- [PPC / Paid Ads](https://jeet.businesdoctor.com/service/ppc-company-in-india): Paid advertising campaigns across Google Search, Performance Max, Meta, YouTube, and LinkedIn, with conversion tracking and campaign optimization.
+- [Ecommerce Management](https://jeet.businesdoctor.com/service/ecommerce-management-company-in-india): Amazon, Flipkart, and Shopify marketplace operations, catalogue optimization, A+ content, sponsored campaigns, and Buy Box management.
+- [Graphic Design](https://jeet.businesdoctor.com/service/graphic-design-company-in-india): Corporate identity, logo systems, brand guidelines, marketing creatives, pitch decks, brochures, and visual communication.
+- [SEO Services in India](https://jeet.businesdoctor.com/service/seo-services-in-india): Technical SEO, on-page optimization, Core Web Vitals, content architecture, link building, and structured data implementation.
+- [Social Media Marketing](https://jeet.businesdoctor.com/service/social-media-marketing-company-in-india): Social media strategy, editorial calendars, community management, influencer coordination, paid social campaigns, and audience engagement.
+- [Product Photography](https://jeet.businesdoctor.com/service/product-photography-company-in-india): Commercial and e-commerce product photography, lifestyle shoots, 360-degree product imagery, retouching, and marketplace-ready visuals.
+- [Video Editing](https://jeet.businesdoctor.com/service/video-editing-company-in-india): Reels and Shorts editing, corporate videos, product videos, motion graphics, colour grading, and performance-focused video creatives.
+- [Web Development](https://jeet.businesdoctor.com/service/web-development-company-in-india): Custom business websites, web applications, client portals, secure database solutions, and performance-focused web development.
 
 ## Blog
 
-- [Why Your Website Is Losing Customers: 7 Performance Issues You Should Fix](https://demo.businesdoctor.com/blog/website-performance-issues-losing-customers): Identify website performance problems involving loading speed, mobile experience, navigation, calls to action, SEO, media optimization, and trust signals.
-- [Modern UI/UX Design as a Revenue Multiplier: Why Premium Design Eliminates Price Resistance](https://demo.businesdoctor.com/blog/brand-architecture-as-risk-mitigation): Explains how professional UI/UX, consistent visual identity, and design systems improve credibility and reduce friction in customer journeys.
-- [The Speed Advantage: How Sub-Second Load Times Drive Search Rankings and Sales](https://demo.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation): An engineering-focused overview of Core Web Vitals, page speed, website architecture, and their relationship with search visibility and conversions.
-- [Why Increasing Ad Spend on a Slow, Broken Website Drains Your Marketing Budget](https://demo.businesdoctor.com/blog/the-symptom-trap-why-ad-spend-fails-broken-funnels): Explores why increasing paid media budgets cannot compensate for broken websites and conversion funnels.
+- [Why Your Website Is Losing Customers: 7 Performance Issues You Should Fix](https://jeet.businesdoctor.com/blog/website-performance-issues-losing-customers): Identify website performance problems involving loading speed, mobile experience, navigation, calls to action, SEO, media optimization, and trust signals.
+- [Modern UI/UX Design as a Revenue Multiplier: Why Premium Design Eliminates Price Resistance](https://jeet.businesdoctor.com/blog/brand-architecture-as-risk-mitigation): Explains how professional UI/UX, consistent visual identity, and design systems improve credibility and reduce friction in customer journeys.
+- [The Speed Advantage: How Sub-Second Load Times Drive Search Rankings and Sales](https://jeet.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation): An engineering-focused overview of Core Web Vitals, page speed, website architecture, and their relationship with search visibility and conversions.
+- [Why Increasing Ad Spend on a Slow, Broken Website Drains Your Marketing Budget](https://jeet.businesdoctor.com/blog/the-symptom-trap-why-ad-spend-fails-broken-funnels): Explores why increasing paid media budgets cannot compensate for broken websites and conversion funnels.
 
 ## Case Studies
 
-- [Scaling B2B Acquisition: 240% Demo Booking Growth for PayGuard](https://demo.businesdoctor.com/case-studies/fintech-saas-funnel-resuscitation): A FinTech SaaS case study covering website and funnel improvements, Google Ads and LinkedIn campaign restructuring, and increased demo bookings.
-- [Custom E-Commerce Architecture: Sub-Second Load & 162% Revenue Surge for AURA Atelier](https://demo.businesdoctor.com/case-studies/d2c-apparel-vital-infrastructure-overhaul): An e-commerce case study focused on custom storefront engineering, mobile performance, checkout improvements, and revenue growth.
-- [Marketplace Management & ROAS Scaling: 4.6x Ad Return for Apex Industrial](https://demo.businesdoctor.com/case-studies/multichannel-retail-marketplace-dominance): A marketplace growth case study covering Amazon and Flipkart catalogue optimization, Buy Box protection, and advertising performance.
+- [Scaling B2B Acquisition: 240% Demo Booking Growth for PayGuard](https://jeet.businesdoctor.com/case-studies/fintech-saas-funnel-resuscitation): A FinTech SaaS case study covering website and funnel improvements, Google Ads and LinkedIn campaign restructuring, and increased demo bookings.
+- [Custom E-Commerce Architecture: Sub-Second Load & 162% Revenue Surge for AURA Atelier](https://jeet.businesdoctor.com/case-studies/d2c-apparel-vital-infrastructure-overhaul): An e-commerce case study focused on custom storefront engineering, mobile performance, checkout improvements, and revenue growth.
+- [Marketplace Management & ROAS Scaling: 4.6x Ad Return for Apex Industrial](https://jeet.businesdoctor.com/case-studies/multichannel-retail-marketplace-dominance): A marketplace growth case study covering Amazon and Flipkart catalogue optimization, Buy Box protection, and advertising performance.
 
 ## Important Website Links
 
-- [Services](https://demo.businesdoctor.com/service/digital-marketing-company-in-india)
-- [Blog listing](https://demo.businesdoctor.com/blog)
-- [Case studies listing](https://demo.businesdoctor.com/case-studies)
-- [Contact](https://demo.businesdoctor.com/contact)
+- [Services](https://jeet.businesdoctor.com/service/digital-marketing-company-in-india)
+- [Blog listing](https://jeet.businesdoctor.com/blog)
+- [Case studies listing](https://jeet.businesdoctor.com/case-studies)
+- [Contact](https://jeet.businesdoctor.com/contact)

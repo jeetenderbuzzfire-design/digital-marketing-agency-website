@@ -33,7 +33,7 @@ if ($cleanPath === '/case-studies.php') {
     $cleanPath = '/case-studies';
 }
 
-$canonicalBase = defined('CANONICAL_BASE_URL') ? rtrim(CANONICAL_BASE_URL, '/') : 'https://demo.businesdoctor.com';
+$canonicalBase = defined('CANONICAL_BASE_URL') ? rtrim(CANONICAL_BASE_URL, '/') : 'https://jeet.businesdoctor.com';
 if (!empty($canonicalUrl)) {
     $currentBase = defined('BASE_URL') ? rtrim(BASE_URL, '/') : '';
     if ($currentBase !== '' && str_starts_with($canonicalUrl, $currentBase)) {

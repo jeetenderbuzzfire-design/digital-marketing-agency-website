@@ -669,7 +669,7 @@ function insertCodeBlock() {
 }
 
 function insertLink() {
-  const url = prompt('Enter link URL (e.g. https://demo.businesdoctor.com/service/seo):', 'https://');
+  const url = prompt('Enter link URL (e.g. https://jeet.businesdoctor.com/service/seo):', 'https://');
   if (url) {
     insertSyntax('[', '](' + url + ')');
   }

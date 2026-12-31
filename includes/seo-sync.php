@@ -32,10 +32,10 @@ class SeoSyncEngine
         } elseif (defined('BASE_URL') && !empty(BASE_URL)) {
             $base = rtrim(BASE_URL, '/');
         } else {
-            $base = 'https://demo.businesdoctor.com';
+            $base = 'https://jeet.businesdoctor.com';
         }
         // Strict safety normalization: Never allow demo.businessdoctor.com with extra 's'
-        return str_replace('demo.businessdoctor.com', 'demo.businesdoctor.com', $base);
+        return str_replace(['demo.businessdoctor.com', 'demo.businesdoctor.com'], 'jeet.businesdoctor.com', $base);
     }
 
 

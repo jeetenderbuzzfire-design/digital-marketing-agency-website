@@ -1,6 +1,6 @@
 # Google Business Profile Management
 
-* Original page: https://demo.businesdoctor.com/service/google-business-profile-company-in-india
+* Original page: https://jeet.businesdoctor.com/service/google-business-profile-company-in-india
 * Page type: Frequently asked questions
 
 ## Summary
@@ -15,7 +15,7 @@ GOOGLE BUSINESS PROFILE MANAGEMENT COMPANY IN INDIA
 
 We manage your Google Business Profile including setting up your profile, managing your reviews, posts and monthly reports. We work with local retailers, clinics, restaurants and multi-branch brands throughout Delhi NCR. If you're looking for a Google Business Profile management company in India that can track genuine calls and visits, simply send us your profile link and we'll provide a free audit.
 
-[Get a Free Audit & Quote](https://demo.businesdoctor.com/contact) [Explore Services](https://demo.businesdoctor.com/service/google-business-profile-company-in-india#services-list)
+[Get a Free Audit & Quote](https://jeet.businesdoctor.com/contact) [Explore Services](https://jeet.businesdoctor.com/service/google-business-profile-company-in-india#services-list)
 
 Locations Profiles Managed: Single and multi-location
 
@@ -69,7 +69,7 @@ We link your profile to your website, review system and call tracking so that th
 
 **Post and Offer Management:** Fresh updates on a fixed schedule.
 
-[Get a Free Audit & Quote](https://demo.businesdoctor.com/contact)
+[Get a Free Audit & Quote](https://jeet.businesdoctor.com/contact)
 
 LOCAL DISCOVERY TELEMETRY MAPS 3-PACK ACTIVE
 
@@ -381,7 +381,7 @@ TAKE THE NEXT STEP
 
 If you're looking for a Google Business Profile management company in India that can track genuine calls and visits, simply send us your profile link and we'll provide a free audit.
 
-[Get a Free Audit & Quote](https://demo.businesdoctor.com/contact) [Request Local Audit](https://demo.businesdoctor.com/audit)
+[Get a Free Audit & Quote](https://jeet.businesdoctor.com/contact) [Request Local Audit](https://jeet.businesdoctor.com/audit)
 
 +91 99994 48988
 
@@ -407,4 +407,4 @@ Send Consultation Request
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/service/google-business-profile-company-in-india
+https://jeet.businesdoctor.com/service/google-business-profile-company-in-india

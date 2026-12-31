@@ -1,6 +1,6 @@
 # Web Development
 
-* Original page: https://demo.businesdoctor.com/service/web-development-company-in-india
+* Original page: https://jeet.businesdoctor.com/service/web-development-company-in-india
 * Page type: Frequently asked questions
 
 ## Summary
@@ -15,7 +15,7 @@ WEBSITE DEVELOPMENT COMPANY IN INDIA
 
 Looking for a Website Development Company in India specialising in high-Performance Websites and Enterprise Software? Businessdoctor is a company that designs user friendly, fast corporate websites, client portals and secure web applications for companies in India. We build every website from scratch, not just a template. We use modern technologies like PHP 8+ and JavaScript to make your website fast and smooth. A user-friendly website leads to better Google rankings and more leads.
 
-[Get a Free Consultation](https://demo.businesdoctor.com/contact) [Explore Capabilities](https://demo.businesdoctor.com/service/web-development-company-in-india#services-list)
+[Get a Free Consultation](https://jeet.businesdoctor.com/contact) [Explore Capabilities](https://jeet.businesdoctor.com/service/web-development-company-in-india#services-list)
 
 Architectural Philosophy
 
@@ -33,7 +33,7 @@ Our professional website development services make sure that we build your websi
 
 **Long-Lasting Code –** We write clean and organised code that makes your website easy to manage and update
 
-[Schedule Diagnostic Call](https://demo.businesdoctor.com/contact)
+[Schedule Diagnostic Call](https://jeet.businesdoctor.com/contact)
 
 SYSTEM ARCHITECTURE TELEMETRY PRODUCTION ENGINE ACTIVE
 
@@ -321,7 +321,7 @@ TAKE THE NEXT STEP
 
 Schedule a discovery consultation with our senior software architects. We will analyze your system requirements, review existing codebases, and propose an optimal engineering blueprint.
 
-[Get a Free Consultation](https://demo.businesdoctor.com/contact) [Request Technical Audit](https://demo.businesdoctor.com/audit)
+[Get a Free Consultation](https://jeet.businesdoctor.com/contact) [Request Technical Audit](https://jeet.businesdoctor.com/audit)
 
 +91 99994 48988
 
@@ -347,4 +347,4 @@ Send Consultation Request
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/service/web-development-company-in-india
+https://jeet.businesdoctor.com/service/web-development-company-in-india

@@ -1,6 +1,6 @@
 # About our company / Business Doctor - Digital Marketing company in India
 
-* Original page: https://demo.businesdoctor.com/about
+* Original page: https://jeet.businesdoctor.com/about
 * Page type: Company information
 
 ## Summary
@@ -15,7 +15,7 @@ ABOUT OUR COMPANY
 
 Business Doctor is a digital marketing company in India that provides seo services in india , ppc services, social media marketing in India, website development services and graphic design services in India, which helps your business to grow and reach its full potential. We personalize every strategy according to your business needs. We aim to increase your brand visibility and get you quality leads.
 
-[Schedule a Project Consultation](https://demo.businesdoctor.com/contact) [Explore Our Services](https://demo.businesdoctor.com/service/digital-marketing-company-in-india)
+[Schedule a Project Consultation](https://jeet.businesdoctor.com/contact) [Explore Our Services](https://jeet.businesdoctor.com/service/digital-marketing-company-in-india)
 
 Transparent Weekly Reporting
 
@@ -101,10 +101,10 @@ Business Doctors is a trusted digital marketing company in India. Our vision is 
 
 Schedule an introductory discovery call with our tech leads to discuss your web development, digital marketing, or branding requirements.
 
-[Schedule a Project Consultation](https://demo.businesdoctor.com/contact) [Request Free Digital Audit](https://demo.businesdoctor.com/audit)
+[Schedule a Project Consultation](https://jeet.businesdoctor.com/contact) [Request Free Digital Audit](https://jeet.businesdoctor.com/audit)
 
 Direct Advisory: +91 99994 48988 • Official Email: sales@businesdoctor.com • Response SLA: Within 2 Business Hours
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/about
+https://jeet.businesdoctor.com/about

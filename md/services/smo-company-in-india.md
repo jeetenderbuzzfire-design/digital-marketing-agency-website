@@ -1,6 +1,6 @@
 # SMO
 
-* Original page: https://demo.businesdoctor.com/service/smo-company-in-india
+* Original page: https://jeet.businesdoctor.com/service/smo-company-in-india
 * Page type: Frequently asked questions
 
 ## Summary
@@ -15,7 +15,7 @@ SOCIAL MEDIA OPTIMIZATION • DELHI
 
 We optimize your profiles, content and community so the right customers find you, trust you and enquire. BusinessDoctor is a Delhi-based SMO company built around measurable engagement, not vanity followers.
 
-[Get a Free SMO Audit](https://demo.businesdoctor.com/contact) [Explore Our Services](https://demo.businesdoctor.com/service/smo-company-in-india#services-list)
+[Get a Free SMO Audit](https://jeet.businesdoctor.com/contact) [Explore Our Services](https://jeet.businesdoctor.com/service/smo-company-in-india#services-list)
 
 KEY TAKEAWAYS AT A GLANCE
 
@@ -59,7 +59,7 @@ Many Delhi businesses post daily and still get no enquiries. The reason is rarel
 
 **Community and Social Proof:** Fast replies, reviews and user content that build credibility.
 
-[Schedule a Free SMO Audit](https://demo.businesdoctor.com/contact)
+[Schedule a Free SMO Audit](https://jeet.businesdoctor.com/contact)
 
 SOCIAL GROWTH DIAGNOSTICS DIAGNOSTICS ACTIVE
 
@@ -100,7 +100,7 @@ Bio and handle keyword fit; Highlights and pinned posts; Link-in-bio and CTA set
 
 Business Value More profile visits turn into clicks and enquiries.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### Content Strategy and Calendar
 
@@ -113,7 +113,7 @@ Monthly content pillars; Reels, carousels and posts; Festival and trend planning
 
 Business Value Steady, on-brand content that keeps your audience coming back.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### Social SEO, Hashtags and Keywords
 
@@ -126,7 +126,7 @@ Keyword research for each platform; Hashtag sets by topic; Alt text and caption 
 
 Business Value Your content appears when customers search inside social apps.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### Community Management and Engagement
 
@@ -139,7 +139,7 @@ Comment and DM replies; Audience Q&A posts; Reputation monitoring; Lead hand-off
 
 Business Value Faster responses build trust and shorten the buying decision.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### Influencer and Collaboration Outreach
 
@@ -152,7 +152,7 @@ Micro-influencer shortlisting; Outreach and brief writing; Collaboration trackin
 
 Business Value Borrowed audiences bring qualified traffic at lower cost.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### Analytics and Monthly Reporting
 
@@ -165,7 +165,7 @@ Reach, engagement and click tracking; Competitor benchmarking; Best-time and bes
 
 Business Value You see exactly what worked and where to invest next.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 PREDICTABLE EXECUTION TIMELINE
 
@@ -307,7 +307,7 @@ Product reels, user content and shoppable posts that move followers toward the c
 
 Result Higher social-to-cart clicks
 
-[Explore This Sector →](https://demo.businesdoctor.com/contact)
+[Explore This Sector →](https://jeet.businesdoctor.com/contact)
 
 EDUCATION
 
@@ -317,7 +317,7 @@ Faculty videos, result stories and admission-season campaigns that bring parent 
 
 Result More admission enquiries
 
-[Explore This Sector →](https://demo.businesdoctor.com/contact)
+[Explore This Sector →](https://jeet.businesdoctor.com/contact)
 
 HEALTHCARE
 
@@ -327,7 +327,7 @@ Patient education posts, doctor profiles and review highlights that build trust 
 
 Result More appointment requests
 
-[Explore This Sector →](https://demo.businesdoctor.com/contact)
+[Explore This Sector →](https://jeet.businesdoctor.com/contact)
 
 FREQUENTLY ASKED QUESTIONS
 
@@ -365,7 +365,7 @@ TAKE THE NEXT STEP
 
 Share your brand details and goals. We will send a free social media audit with clear next steps within 24 hours.
 
-[Book Your Free SMO Audit](https://demo.businesdoctor.com/contact) [Request Digital Audit](https://demo.businesdoctor.com/audit)
+[Book Your Free SMO Audit](https://jeet.businesdoctor.com/contact) [Request Digital Audit](https://jeet.businesdoctor.com/audit)
 
 No contract. No obligation. Your audit is yours to keep.
 
@@ -393,4 +393,4 @@ Send Consultation Request
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/service/smo-company-in-india
+https://jeet.businesdoctor.com/service/smo-company-in-india

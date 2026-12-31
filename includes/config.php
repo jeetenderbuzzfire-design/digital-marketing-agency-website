@@ -111,7 +111,7 @@ define('APP_HEADQUARTERS', 'First Floor, Ram Dutt Enclave, B-16, Block D, Uttam 
 $envAppUrl = getenv('APP_URL');
 if (!empty($envAppUrl)) {
     // Correct any misspelled hostname with double 's' in APP_URL environment setting
-    $envAppUrl = str_replace('demo.businessdoctor.com', 'demo.businesdoctor.com', $envAppUrl);
+    $envAppUrl = str_replace(['demo.businessdoctor.com', 'demo.businesdoctor.com'], 'jeet.businesdoctor.com', $envAppUrl);
 }
 // If running on local XAMPP Apache or localhost without custom host domain, dynamically derive base URL
 $currentHost = $_SERVER['HTTP_HOST'] ?? '';
@@ -129,11 +129,11 @@ if (!empty($envAppUrl) && (!$isLocalHost || $envPointsToLocal)) {
     define('BASE_URL', rtrim($envAppUrl, '/'));
 } else {
     $protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' || (isset($_SERVER['SERVER_PORT']) && (int)$_SERVER['SERVER_PORT'] === 443)) ? "https://" : "http://";
-    $host = $_SERVER['HTTP_HOST'] ?? 'demo.businesdoctor.com';
+    $host = $_SERVER['HTTP_HOST'] ?? 'jeet.businesdoctor.com';
     if ($host === 'demo.businessdoctor.com') {
-        $host = 'demo.businesdoctor.com';
+        $host = 'jeet.businesdoctor.com';
     }
-    if ($host === 'demo.businesdoctor.com') {
+    if ($host === 'jeet.businesdoctor.com') {
         $protocol = 'https://';
     }
     if (in_array(php_sapi_name(), ['cli', 'cli-server'], true)) {
@@ -154,13 +154,13 @@ if (!empty($envAppUrl) && (!$isLocalHost || $envPointsToLocal)) {
     define('BASE_URL', $protocol . $host . $basePath);
 }
 define('APP_URL', BASE_URL);
-define('CANONICAL_DOMAIN', 'https://demo.businesdoctor.com');
-define('CANONICAL_BASE_URL', 'https://demo.businesdoctor.com');
+define('CANONICAL_DOMAIN', 'https://jeet.businesdoctor.com');
+define('CANONICAL_BASE_URL', 'https://jeet.businesdoctor.com');
 define('ROOT_PATH', dirname(__DIR__));
 
 // Database Configuration - Explicit Driver Selection
 // Local XAMPP/CLI environment uses local MariaDB (mysql)
-// Production environment (demo.businesdoctor.com) stays strictly on SQLite
+// Production environment (jeet.businesdoctor.com) stays strictly on SQLite
 $defaultDriver = $isLocalHost ? 'mysql' : 'sqlite';
 $driver = getenv('DB_DRIVER');
 if ($isLocalHost && !$localEnvLoadedDriver && (!$driver || $driver === 'sqlite' || getenv('APP_ENV') === 'production')) {

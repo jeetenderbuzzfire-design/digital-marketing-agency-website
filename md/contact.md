@@ -1,6 +1,6 @@
 # Executive Consultation & Inquiries
 
-* Original page: https://demo.businesdoctor.com/contact
+* Original page: https://jeet.businesdoctor.com/contact
 * Page type: Contact and business enquiries
 
 ## Summary
@@ -107,4 +107,4 @@ Bi-weekly deployments, staging environment previews, and direct Slack/Teams coor
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/contact
+https://jeet.businesdoctor.com/contact

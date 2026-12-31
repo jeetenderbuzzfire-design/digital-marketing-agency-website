@@ -1,6 +1,6 @@
 # Video Editing
 
-* Original page: https://demo.businesdoctor.com/service/video-editing-company-in-india
+* Original page: https://jeet.businesdoctor.com/service/video-editing-company-in-india
 * Page type: Frequently asked questions
 
 ## Summary
@@ -15,7 +15,7 @@ VIDEO EDITING COMPANY IN INDIA
 
 Get the footage but no time to edit it? BusinessDoctor is a video editing company in India that turns raw clips into clean, sharp videos for your ads, reels, products and brand. Send your files, tell us the goal, and get a video ready to post.
 
-[Get a Free Consultation](https://demo.businesdoctor.com/contact) [Explore Our Services](https://demo.businesdoctor.com/service/video-editing-company-in-india#services-list)
+[Get a Free Consultation](https://jeet.businesdoctor.com/contact) [Explore Our Services](https://jeet.businesdoctor.com/service/video-editing-company-in-india#services-list)
 
 KEY TAKEAWAYS • WHY BRANDS HIRE BUSINESSDOCTOR?
 
@@ -61,7 +61,7 @@ Our editors work with our marketing team, so every hook and call to action is pl
 
 **Corporate and Testimonial Editing:** Brand films and client stories that build trust fast.
 
-[Get a Free Consultation](https://demo.businesdoctor.com/contact)
+[Get a Free Consultation](https://jeet.businesdoctor.com/contact)
 
 CREATIVE STUDIO TELEMETRY PRODUCTION PIPELINE ACTIVE
 
@@ -361,7 +361,7 @@ TAKE THE NEXT STEP
 
 Looking for a video editing company in India? We work with brands in Noida, Delhi and across Delhi NCR, and online with clients all over India. Send your footage, tell us what you want, and we will send you a quote.
 
-[Get a Free Consultation](https://demo.businesdoctor.com/contact) [Request Digital Audit](https://demo.businesdoctor.com/audit)
+[Get a Free Consultation](https://jeet.businesdoctor.com/contact) [Request Digital Audit](https://jeet.businesdoctor.com/audit)
 
 +91 99994 48988
 
@@ -387,4 +387,4 @@ Send Consultation Request
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/service/video-editing-company-in-india
+https://jeet.businesdoctor.com/service/video-editing-company-in-india

@@ -784,13 +784,13 @@ function previewSchema(id) {
   document.getElementById('previewModalTitle').textContent = `Preview: ${schema.schema_name}`;
   try {
     let raw = schema.schema_json
-      .replaceAll('{{BASE_URL}}', 'https://demo.businesdoctor.com')
+      .replaceAll('{{BASE_URL}}', 'https://jeet.businesdoctor.com')
       .replaceAll('{{ORGANIZATION_NAME}}', 'BusinesDoctor')
       .replaceAll('{{ORGANIZATION_EMAIL}}', 'sales@businesdoctor.com')
-      .replaceAll('{{ORGANIZATION_ID}}', 'https://demo.businesdoctor.com/#organization')
-      .replaceAll('http://127.0.0.1:8000', 'https://demo.businesdoctor.com')
-      .replaceAll('http://localhost:8000', 'https://demo.businesdoctor.com')
-      .replaceAll('https://businessdoctor.com', 'https://demo.businesdoctor.com');
+      .replaceAll('{{ORGANIZATION_ID}}', 'https://jeet.businesdoctor.com/#organization')
+      .replaceAll('http://127.0.0.1:8000', 'https://jeet.businesdoctor.com')
+      .replaceAll('http://localhost:8000', 'https://jeet.businesdoctor.com')
+      .replaceAll('https://businessdoctor.com', 'https://jeet.businesdoctor.com');
     const parsed = JSON.parse(raw);
     document.getElementById('previewJsonOutput').textContent = JSON.stringify(parsed, null, 2);
   } catch (e) {
@@ -891,7 +891,7 @@ function validateSchema(id) {
   });
 
   // Setup Validator URLs
-  const targetPageUrl = 'https://demo.businesdoctor.com' + schema.page_url;
+  const targetPageUrl = 'https://jeet.businesdoctor.com' + schema.page_url;
   document.getElementById('schemaOrgValidatorBtn').href = 'https://validator.schema.org/#url=' + encodeURIComponent(targetPageUrl);
   document.getElementById('googleRichResultsBtn').href = 'https://search.google.com/test/rich-results?url=' + encodeURIComponent(targetPageUrl);
 

@@ -1,6 +1,6 @@
 # Product Photography
 
-* Original page: https://demo.businesdoctor.com/service/product-photography-company-in-india
+* Original page: https://jeet.businesdoctor.com/service/product-photography-company-in-india
 * Page type: Frequently asked questions
 
 ## Summary
@@ -15,7 +15,7 @@ PRODUCT PHOTOGRAPHY COMPANY IN INDIA
 
 Product photography is not just about clicking pictures of your product, it is more about having the right angle, right lighting, right background and more, which makes your product more premium. Business Doctor is a product photography company in India that provides product photography services. Our professional team manages everything from the background to the camera angle that makes your product more realistic.
 
-[Schedule Diagnostic Call](https://demo.businesdoctor.com/contact) [Explore Scope](https://demo.businesdoctor.com/service/product-photography-company-in-india#services-list)
+[Schedule Diagnostic Call](https://jeet.businesdoctor.com/contact) [Explore Scope](https://jeet.businesdoctor.com/service/product-photography-company-in-india#services-list)
 
 VISUAL CONVERSION STANDARDS
 
@@ -33,7 +33,7 @@ A well-equipped studio setup is required for professional photography. We use a 
 
 **Macro Detailing:** Taking close-up shots - highlighting small details, finish, texture and product quality
 
-[Schedule Diagnostic Call](https://demo.businesdoctor.com/contact)
+[Schedule Diagnostic Call](https://jeet.businesdoctor.com/contact)
 
 STUDIO CALIBRATION TELEMETRY SYSTEM STATUS: OPTIMAL
 
@@ -299,7 +299,7 @@ TAKE THE NEXT STEP
 
 Book a studio consultation. Send us your sample details and shot list requirements, and our photography leads will deliver a customized shoot plan and proposal.
 
-[Schedule Diagnostic Call](https://demo.businesdoctor.com/contact) [Request Digital Audit](https://demo.businesdoctor.com/audit)
+[Schedule Diagnostic Call](https://jeet.businesdoctor.com/contact) [Request Digital Audit](https://jeet.businesdoctor.com/audit)
 
 +91 99994 48988
 
@@ -325,4 +325,4 @@ Send Consultation Request
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/service/product-photography-company-in-india
+https://jeet.businesdoctor.com/service/product-photography-company-in-india

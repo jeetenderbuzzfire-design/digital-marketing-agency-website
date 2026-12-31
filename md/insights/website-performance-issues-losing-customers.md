@@ -1,6 +1,6 @@
 # 7 Website Performance Issues That Cost You Customers
 
-* Original page: https://demo.businesdoctor.com/blog/website-performance-issues-losing-customers
+* Original page: https://jeet.businesdoctor.com/blog/website-performance-issues-losing-customers
 * Page type: Blog
 
 ## Summary
@@ -11,11 +11,11 @@ Learn how website speed, poor UX, mobile issues and technical problems affect cu
 
 ✓ Article link copied to clipboard
 
-Web & Digital Strategy 6 min read Nov 10, 2026 [.md Endpoint ↗](https://demo.businesdoctor.com/blog/website-performance-issues-losing-customers.md)
+Web & Digital Strategy 6 min read Nov 10, 2026 [.md Endpoint ↗](https://jeet.businesdoctor.com/blog/website-performance-issues-losing-customers.md)
 
 # Why Your Website Is Losing Customers: 7 Performance Issues You Should Fix
 
-[#Web Performance](https://demo.businesdoctor.com/blog?search=Web+Performance) [#Core Web Vitals](https://demo.businesdoctor.com/blog?search=Core+Web+Vitals) [#Conversion Optimization](https://demo.businesdoctor.com/blog?search=Conversion+Optimization) [#Site Speed](https://demo.businesdoctor.com/blog?search=Site+Speed) [#TTFB](https://demo.businesdoctor.com/blog?search=TTFB)
+[#Web Performance](https://jeet.businesdoctor.com/blog?search=Web+Performance) [#Core Web Vitals](https://jeet.businesdoctor.com/blog?search=Core+Web+Vitals) [#Conversion Optimization](https://jeet.businesdoctor.com/blog?search=Conversion+Optimization) [#Site Speed](https://jeet.businesdoctor.com/blog?search=Site+Speed) [#TTFB](https://jeet.businesdoctor.com/blog?search=TTFB)
 
 Why Your Website Is Losing Customers: 7 Performance Issues You Should Fix EXECUTIVE BRIEFING // ARCHITECTURAL SCHEMATIC
 
@@ -110,41 +110,41 @@ Digital Strategy & Web Development Consultant
 
 The BusinessDoctor Editorial Team shares practical insights on web development, digital strategy, SEO, technology and business growth.
 
-[Consult Author](https://demo.businesdoctor.com/contact)
+[Consult Author](https://jeet.businesdoctor.com/contact)
 
-SHARE BRIEFING: [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdemo.businesdoctor.com%2Fblog%2Fwebsite-performance-issues-losing-customers) [Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Fdemo.businesdoctor.com%2Fblog%2Fwebsite-performance-issues-losing-customers&text=Why+Your+Website+Is+Losing+Customers%3A+7+Performance+Issues+You+Should+Fix)
+SHARE BRIEFING: [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjeet.businesdoctor.com%2Fblog%2Fwebsite-performance-issues-losing-customers) [Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Fjeet.businesdoctor.com%2Fblog%2Fwebsite-performance-issues-losing-customers&text=Why+Your+Website+Is+Losing+Customers%3A+7+Performance+Issues+You+Should+Fix)
 
-[LLM Markdown ↗](https://demo.businesdoctor.com/blog/website-performance-issues-losing-customers.md)
+[LLM Markdown ↗](https://jeet.businesdoctor.com/blog/website-performance-issues-losing-customers.md)
 
 CONTINUED READING
 
 ### Related Engineering Briefings
 
-[View All Blogs →](https://demo.businesdoctor.com/blog)
+[View All Blogs →](https://jeet.businesdoctor.com/blog)
 
-[Modern UI/UX Design as a Revenue Multiplier: Why Premium Design Eliminates Price Resistance](https://demo.businesdoctor.com/blog/brand-architecture-as-risk-mitigation)
+[Modern UI/UX Design as a Revenue Multiplier: Why Premium Design Eliminates Price Resistance](https://jeet.businesdoctor.com/blog/brand-architecture-as-risk-mitigation)
 
 UI/UX & Branding 8 min read
 
-#### [Modern UI/UX Design as a Revenue Multiplier: Why Premium Design Eliminates Price Resistance](https://demo.businesdoctor.com/blog/brand-architecture-as-risk-mitigation)
+#### [Modern UI/UX Design as a Revenue Multiplier: Why Premium Design Eliminates Price Resistance](https://jeet.businesdoctor.com/blog/brand-architecture-as-risk-mitigation)
 
 Commoditized businesses compete on price and face low margins. How professional UI/UX design and consistent visual id...
 
 #Brand Architecture #Digital Identity
 
-[Read Briefing](https://demo.businesdoctor.com/blog/brand-architecture-as-risk-mitigation)
+[Read Briefing](https://jeet.businesdoctor.com/blog/brand-architecture-as-risk-mitigation)
 
-[The Speed Advantage: How Sub-Second Load Times Drive Search Rankings and Sales](https://demo.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation)
+[The Speed Advantage: How Sub-Second Load Times Drive Search Rankings and Sales](https://jeet.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation)
 
 Web Development 5 min read
 
-#### [The Speed Advantage: How Sub-Second Load Times Drive Search Rankings and Sales](https://demo.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation)
+#### [The Speed Advantage: How Sub-Second Load Times Drive Search Rankings and Sales](https://jeet.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation)
 
 Page speed is a major ranking factor for Google and a critical driver of user conversions. An engineering breakdown o...
 
 #Core Web Vitals #Enterprise Valuation
 
-[Read Briefing](https://demo.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation)
+[Read Briefing](https://jeet.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation)
 
 ARCHITECTURAL ADVISORY // ZERO OBLIGATION
 
@@ -152,8 +152,8 @@ ARCHITECTURAL ADVISORY // ZERO OBLIGATION
 
 Connect directly with our senior technology architects to evaluate your existing codebase, audit digital speed, and plan scalable optimizations.
 
-[Request Free Technical Audit](https://demo.businesdoctor.com/audit) [Consult Our Practice Leads](https://demo.businesdoctor.com/contact)
+[Request Free Technical Audit](https://jeet.businesdoctor.com/audit) [Consult Our Practice Leads](https://jeet.businesdoctor.com/contact)
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/blog/website-performance-issues-losing-customers
+https://jeet.businesdoctor.com/blog/website-performance-issues-losing-customers

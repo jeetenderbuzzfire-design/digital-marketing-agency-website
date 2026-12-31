@@ -457,12 +457,12 @@ function getBaseUrl(): string
     if (defined('BASE_URL')) {
         return rtrim(BASE_URL, '/');
     }
-    return 'https://demo.businesdoctor.com';
+    return 'https://jeet.businesdoctor.com';
 }
 
 /**
  * Return clean SEO-friendly URL for main services overview
- * Canonical: https://demo.businesdoctor.com/service/digital-marketing-company-in-india
+ * Canonical: https://jeet.businesdoctor.com/service/digital-marketing-company-in-india
  * Page file: service/digital-marketing-company-in-india.php
  * (old /services, /services.php, /company, /company-in-india, /digital-marketing-company-in-india 301-redirect here)
  */
@@ -473,7 +473,7 @@ function getServicesOverviewUrl(): string
 
 /**
  * Return clean SEO-friendly canonical URL for an individual service
- * Pattern: https://demo.businesdoctor.com/service/{keyword-slug}
+ * Pattern: https://jeet.businesdoctor.com/service/{keyword-slug}
  */
 function getServiceUrl(string $slug): string
 {
@@ -575,7 +575,7 @@ function getBlogListingUrl(): string
 
 /**
  * Return clean SEO-friendly URL for a blog article
- * Pattern: https://demo.businesdoctor.com/blog/{article-slug}
+ * Pattern: https://jeet.businesdoctor.com/blog/{article-slug}
  */
 function getBlogUrl(string $slug): string
 {
@@ -609,11 +609,11 @@ function getCaseStudyUrl(string $slug): string
 /**
  * Return corresponding Markdown URL for any public HTML or route URL
  * Examples:
- *   /about.php -> https://demo.businesdoctor.com/about.php.md
- *   /company/web-software-development -> https://demo.businesdoctor.com/company/web-software-development.md
- *   /company -> https://demo.businesdoctor.com/company.md
- *   /blog/slug -> https://demo.businesdoctor.com/blog/slug.md
- *   / -> https://demo.businesdoctor.com/index.md
+ *   /about.php -> https://jeet.businesdoctor.com/about.php.md
+ *   /company/web-software-development -> https://jeet.businesdoctor.com/company/web-software-development.md
+ *   /company -> https://jeet.businesdoctor.com/company.md
+ *   /blog/slug -> https://jeet.businesdoctor.com/blog/slug.md
+ *   / -> https://jeet.businesdoctor.com/index.md
  */
 function getMarkdownUrl(string $urlOrPath): string
 {
@@ -790,7 +790,7 @@ function probeHttpEndpoint(string $targetUrl): array
         curl_setopt($ch, CURLOPT_PROTOCOLS, CURLPROTO_HTTP | CURLPROTO_HTTPS);
         curl_setopt($ch, CURLOPT_REDIR_PROTOCOLS, CURLPROTO_HTTP | CURLPROTO_HTTPS);
     }
-    curl_setopt($ch, CURLOPT_USERAGENT, 'BusinessDoctor-Audit/1.0 (+https://demo.businesdoctor.com)');
+    curl_setopt($ch, CURLOPT_USERAGENT, 'BusinessDoctor-Audit/1.0 (+https://jeet.businesdoctor.com)');
 
     $start = microtime(true);
     $headerOutput = curl_exec($ch);

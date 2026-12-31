@@ -1,6 +1,6 @@
 # Social Media Marketing
 
-* Original page: https://demo.businesdoctor.com/service/social-media-marketing-company-in-india
+* Original page: https://jeet.businesdoctor.com/service/social-media-marketing-company-in-india
 * Page type: Frequently asked questions
 
 ## Summary
@@ -15,7 +15,7 @@ Performance-Driven Social Media Marketing
 
 BusinessDoctor is a results-focused social media marketing company in India that turns social media into a measurable revenue channel. Our team combines data-led strategy, scroll-stopping creative and precision paid campaigns to bring you qualified leads, not vanity likes.
 
-[Get a Free Social Media Audit](https://demo.businesdoctor.com/contact) [Explore Our Services](https://demo.businesdoctor.com/service/social-media-marketing-company-in-india#services-list)
+[Get a Free Social Media Audit](https://jeet.businesdoctor.com/contact) [Explore Our Services](https://jeet.businesdoctor.com/service/social-media-marketing-company-in-india#services-list)
 
 Key Takeaways at a Glance
 
@@ -65,7 +65,7 @@ Whether you serve customers in Connaught Place, Nehru Place or across India, our
 
 Choosing the right social media marketing company in India means finding a team that is accountable for revenue. Our strategists, designers and ad specialists work as one unit with a single plan and a single report.
 
-[Schedule a Discovery Call](https://demo.businesdoctor.com/contact)
+[Schedule a Discovery Call](https://jeet.businesdoctor.com/contact)
 
 TARGET BENCHMARKS METRICS LIVE
 
@@ -106,7 +106,7 @@ We study your brand, competitors and audience to build a 90-day roadmap with cle
 
 Business Value A clear plan that focuses your budget on what grows the business.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### 2. Content Creation & Reels Production
 
@@ -119,7 +119,7 @@ As an Instagram marketing agency in India, we produce posts, carousels and Reels
 
 Business Value Consistent, high-quality content that builds trust.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### 3. Paid Social Advertising
 
@@ -132,7 +132,7 @@ Our Facebook ads agency in India plans and optimizes campaigns on Meta, LinkedIn
 
 Business Value Lower acquisition cost and predictable lead flow.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### 4. Influencer & UGC Marketing
 
@@ -145,7 +145,7 @@ We connect your brand with relevant creators and produce user-generated content 
 
 Business Value Authentic recommendations that shorten the path to purchase.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### 5. Community Management & Reputation
 
@@ -158,7 +158,7 @@ As a social media management company in India, we reply to comments and messages
 
 Business Value Faster responses and a protected brand image.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 ### 6. Social Analytics & Lead Tracking
 
@@ -171,7 +171,7 @@ We connect social platforms to your website and CRM so you see which post, ad or
 
 Business Value Complete ROI visibility for every decision.
 
-[Inquire About This Service →](https://demo.businesdoctor.com/contact)
+[Inquire About This Service →](https://jeet.businesdoctor.com/contact)
 
 DELIVERY FRAMEWORK
 
@@ -381,7 +381,7 @@ TAKE THE NEXT STEP
 
 Share your goals and our team will send a free social media audit within 24 hours. As a trusted social media marketing company in India, we keep every promise simple: clear targets, honest reporting and campaigns that grow your business month after month.
 
-[Book a Free Consultation](https://demo.businesdoctor.com/contact) [Request Digital Audit](https://demo.businesdoctor.com/audit)
+[Book a Free Consultation](https://jeet.businesdoctor.com/contact) [Request Digital Audit](https://jeet.businesdoctor.com/audit)
 
 Free audit • No obligation • Reply within 2 hours
 
@@ -409,4 +409,4 @@ Send Consultation Request
 
 ## Canonical URL
 
-https://demo.businesdoctor.com/service/social-media-marketing-company-in-india
+https://jeet.businesdoctor.com/service/social-media-marketing-company-in-india

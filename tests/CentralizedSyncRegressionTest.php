@@ -99,16 +99,16 @@ class CentralizedSyncRegressionTest
         $this->assert("md/index.md permanently removed", !file_exists(ROOT_PATH . '/md/index.md'));
 
         $tenServices = [
-            'smo' => 'https://demo.businesdoctor.com/smo-company-in-india',
-            'google-business-profile' => 'https://demo.businesdoctor.com/google-business-profile-company-in-india',
-            'ppc-paid-ads' => 'https://demo.businesdoctor.com/ppc-company-in-india',
-            'ecommerce-management' => 'https://demo.businesdoctor.com/ecommerce-management-company-in-india',
-            'graphic-design' => 'https://demo.businesdoctor.com/graphic-design-company-in-india',
-            'seo' => 'https://demo.businesdoctor.com/seo-services-in-india',
-            'social-media-marketing' => 'https://demo.businesdoctor.com/social-media-marketing-company-in-india',
-            'product-photography' => 'https://demo.businesdoctor.com/product-photography-company-in-india',
-            'video-editing' => 'https://demo.businesdoctor.com/video-editing-company-in-india',
-            'web-development' => 'https://demo.businesdoctor.com/web-development-company-in-india',
+            'smo' => 'https://jeet.businesdoctor.com/smo-company-in-india',
+            'google-business-profile' => 'https://jeet.businesdoctor.com/google-business-profile-company-in-india',
+            'ppc-paid-ads' => 'https://jeet.businesdoctor.com/ppc-company-in-india',
+            'ecommerce-management' => 'https://jeet.businesdoctor.com/ecommerce-management-company-in-india',
+            'graphic-design' => 'https://jeet.businesdoctor.com/graphic-design-company-in-india',
+            'seo' => 'https://jeet.businesdoctor.com/seo-services-in-india',
+            'social-media-marketing' => 'https://jeet.businesdoctor.com/social-media-marketing-company-in-india',
+            'product-photography' => 'https://jeet.businesdoctor.com/product-photography-company-in-india',
+            'video-editing' => 'https://jeet.businesdoctor.com/video-editing-company-in-india',
+            'web-development' => 'https://jeet.businesdoctor.com/web-development-company-in-india',
         ];
 
         foreach ($tenServices as $slug => $expectedUrl) {
@@ -198,7 +198,7 @@ class CentralizedSyncRegressionTest
         $llmsTxt = SeoSyncEngine::isCustomMarkdown('llms.txt') ? SeoSyncEngine::generateLlmsTxt() : file_get_contents(ROOT_PATH . '/llms.txt');
         $mdFile = ROOT_PATH . "/md/insights/{$testSlug}.md";
 
-        $expectedBlogUrl = "https://demo.businesdoctor.com/blog/{$testSlug}";
+        $expectedBlogUrl = "https://jeet.businesdoctor.com/blog/{$testSlug}";
         $this->assert("New blog in sitemap.xml", str_contains($sitemap, "<loc>{$expectedBlogUrl}</loc>"));
         $this->assert("New blog in llms.txt", str_contains($llmsTxt, "({$expectedBlogUrl})"));
         $this->assert("New blog physical markdown generated", file_exists($mdFile));
@@ -266,7 +266,7 @@ class CentralizedSyncRegressionTest
         $llmsTxt = file_get_contents(ROOT_PATH . '/llms.txt');
         $mdFile = ROOT_PATH . "/md/insights/{$this->createdBlogSlug}.md";
 
-        $expectedBlogUrl = "https://demo.businesdoctor.com/blog/{$this->createdBlogSlug}";
+        $expectedBlogUrl = "https://jeet.businesdoctor.com/blog/{$this->createdBlogSlug}";
         $this->assert("Unpublished blog removed from sitemap.xml", !str_contains($sitemap, $expectedBlogUrl));
         $this->assert("Unpublished blog removed from llms.txt", !str_contains($llmsTxt, $expectedBlogUrl));
         $this->assert("Unpublished blog physical markdown purged", !file_exists($mdFile));
@@ -293,7 +293,7 @@ class CentralizedSyncRegressionTest
         }
         $c = $cases[0];
         $slug = $c['slug'];
-        $expectedUrl = "https://demo.businesdoctor.com/case-studies/{$slug}";
+        $expectedUrl = "https://jeet.businesdoctor.com/case-studies/{$slug}";
 
         $sitemap = file_get_contents(ROOT_PATH . '/sitemap.xml');
         $llmsTxt = file_get_contents(ROOT_PATH . '/llms.txt');
@@ -316,7 +316,7 @@ class CentralizedSyncRegressionTest
 
         $content = file_get_contents($aboutMd);
         $this->assert("About markdown has substantial content (> 3000 bytes)", strlen($content) > 3000, "Size = " . strlen($content) . " bytes");
-        $this->assert("About markdown contains canonical link", str_contains($content, 'https://demo.businesdoctor.com/about'));
+        $this->assert("About markdown contains canonical link", str_contains($content, 'https://jeet.businesdoctor.com/about'));
         echo "\n";
     }
 
