@@ -598,6 +598,8 @@ $consultationUrl = appUrl('contact');
 <!-- ============================================================
      SECTION 9 — FREQUENTLY ASKED QUESTIONS
      ============================================================ -->
+<?php $testimonialPage = 'web-development-company-in-india'; require dirname(__DIR__) . '/includes/partials/testimonials.php'; ?>
+
 <section class="srv-section" id="faq">
   <div class="srv-container">
     <div class="srv-section-header text-center">

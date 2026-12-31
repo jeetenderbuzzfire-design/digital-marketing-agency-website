@@ -124,6 +124,8 @@ require_once dirname(__DIR__) . '/includes/header.php';
 </section>
 
 <!-- Quote & Audit CTA -->
+<?php $testimonialPage = 'digital-marketing-company-in-india'; require dirname(__DIR__) . '/includes/partials/testimonials.php'; ?>
+
 <?php
 $ctaEyebrow = "LET'S BEGIN";
 $ctaHeading = 'Need a Custom IT or Digital Marketing Solution for <em>Your Business?</em>';

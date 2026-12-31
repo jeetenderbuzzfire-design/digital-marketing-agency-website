@@ -195,4 +195,5 @@ if (file_exists($servicePartial)) {
 </section>
 <?php } ?>
 
+<?php if (!file_exists($servicePartial)) { $testimonialPage = 'other-services'; require __DIR__ . '/includes/partials/testimonials.php'; } ?>
 <?php require_once __DIR__ . '/includes/footer.php'; ?>

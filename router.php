@@ -188,6 +188,10 @@ if ($uri === '/case-studies' || $uri === '/case-studies/') {
 }
 
 // 8. Clean Core Public Pages (/about, /contact)
+if ($uri === '/testimonials' || $uri === '/testimonials/') {
+    require __DIR__ . '/testimonials.php';
+    exit;
+}
 if ($uri === '/about' || $uri === '/about/') {
     require __DIR__ . '/about.php';
     return true;

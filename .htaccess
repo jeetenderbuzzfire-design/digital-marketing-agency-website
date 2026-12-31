@@ -109,6 +109,9 @@ AddType text/markdown .md
     # redirect keeps the correct base path). Must stay ABOVE the generic service rules below.
     RewriteRule ^(?:service/digital-marketing-company-in-india|digital-marketing-company-in-india|services|services\.php|company|company-in-india)/?$ service/digital-marketing-company-in-india.php [L,QSA]
 
+    # Clean Testimonials URL: /testimonials -> testimonials.php
+    RewriteRule ^testimonials/?$ testimonials.php [L,QSA]
+
     # 301 Redirect old /insights/{slug} to /blog/{slug}
     RewriteRule ^insights/([a-zA-Z0-9_-]+)/?$ /blog/$1 [R=301,L]
 

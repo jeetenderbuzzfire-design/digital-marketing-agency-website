@@ -1051,6 +1051,8 @@ $consultationUrl = appUrl('contact');
 <!-- ============================================================
      SECTION 10 — INTERACTIVE FAQ ACCORDION
      ============================================================ -->
+<?php $testimonialPage = 'seo-services-in-india'; require dirname(__DIR__) . '/includes/partials/testimonials.php'; ?>
+
 <section class="srv-section srv-bg-surface" id="faq">
   <div class="srv-container">
     <div class="srv-section-header text-center">

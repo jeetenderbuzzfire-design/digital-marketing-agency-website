@@ -170,6 +170,25 @@ CREATE TABLE IF NOT EXISTS `insights` (
 -- ------------------------------------------------------------
 -- 7. Media Library Table
 -- ------------------------------------------------------------
+CREATE TABLE IF NOT EXISTS `testimonials` (
+  `id` INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  `client_name` VARCHAR(150) NOT NULL,
+  `designation` VARCHAR(200) NULL,
+  `company` VARCHAR(150) NULL,
+  `logo_path` VARCHAR(255) NULL,
+  `review` TEXT NOT NULL,
+  `rating` DECIMAL(2,1) NOT NULL DEFAULT 5.0,
+  `sort_order` INT NOT NULL DEFAULT 0,
+  `is_published` INT NOT NULL DEFAULT 1,
+  `created_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  `pages` TEXT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS `testimonial_settings` (
+  `name` VARCHAR(50) NOT NULL PRIMARY KEY,
+  `value` VARCHAR(255) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 CREATE TABLE IF NOT EXISTS `media` (
     `id` INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
     `filename` VARCHAR(255) NOT NULL,

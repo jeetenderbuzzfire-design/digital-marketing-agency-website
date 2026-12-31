@@ -796,6 +796,9 @@ require_once __DIR__ . '/includes/header.php';
   </div>
 </section>
 
+<!-- CLIENT TESTIMONIALS (managed from admin) -->
+<?php $testimonialPage = 'home'; require __DIR__ . '/includes/partials/testimonials.php'; ?>
+
 <!-- FAQS -->
 <section class="section faq-section section-tint" id="faq">
   <div class="section-header">
