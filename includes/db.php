@@ -89,7 +89,17 @@ class Database
                 $options[PDO::MYSQL_ATTR_INIT_COMMAND] = "SET NAMES " . DB_CHARSET . " COLLATE utf8mb4_unicode_ci";
             }
 
-            self::$instance = new PDO($dsn, DB_USER, DB_PASS, $options);
+            try {
+                self::$instance = new PDO($dsn, DB_USER, DB_PASS, $options);
+            } catch (PDOException $e) {
+                // On shared hosting the web server often may not use the public MySQL
+                // hostname; the same database is reachable there as "localhost".
+                if (APP_ENV !== 'production' || $host === 'localhost') {
+                    throw $e;
+                }
+                error_log('[DATABASE] ' . $host . ' failed, retrying on localhost: ' . $e->getMessage());
+                self::$instance = new PDO(str_replace('host=' . $host . ';', 'host=localhost;', $dsn), DB_USER, DB_PASS, $options);
+            }
             self::$driver = 'mysql';
             return self::$instance;
         } catch (PDOException $e) {
