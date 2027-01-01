@@ -13,6 +13,7 @@ require_once __DIR__ . '/includes/testimonials.php';
 $pageTitle = 'Client Testimonials — BusinessDoctor';
 $pageDescription = 'What clients say about working with BusinessDoctor.';
 $bodyPage = 'testimonials';
+$schemaPageKey = 'testimonials';
 
 require_once __DIR__ . '/includes/header.php';
 

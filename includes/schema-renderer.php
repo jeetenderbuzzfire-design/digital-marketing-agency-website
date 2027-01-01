@@ -9,6 +9,7 @@ declare(strict_types=1);
 require_once __DIR__ . '/config.php';
 require_once __DIR__ . '/db.php';
 require_once __DIR__ . '/functions.php';
+require_once __DIR__ . '/schema-fixes.php';
 
 /**
  * Return list of all natively supported pages for Schema Management
@@ -260,7 +261,7 @@ function getPrimaryOrganizationSchema(string $baseUrl = ''): array
     $appName = 'BusinessDoctor';
     $legalName = 'BusinessDoctor IT Solutions & Digital Services Private Limited';
     $email = 'sales@businesdoctor.com';
-    $phone = '+1 (800) 492-3628';
+    $phone = APP_PHONE;
 
     try {
         $pdo = Database::getConnection();
@@ -474,6 +475,14 @@ function generateArticleSchemaGraph(array $article, string $baseUrl = ''): array
 }
 
 function renderPageSchemas(?string $pageKey = null, array $contextData = []): string
+{
+    if ($pageKey === null || $pageKey === '') {
+        $pageKey = detectCurrentPageKey();
+    }
+    return bdApplySchemaFixes(buildPageSchemas($pageKey, $contextData), $pageKey, $contextData);
+}
+
+function buildPageSchemas(?string $pageKey = null, array $contextData = []): string
 {
     $renderedSchemas = [];
 
