@@ -55,8 +55,8 @@ $practices = getPracticeAreas();
   <div class="footer-bottom">
     <span>&copy; <?= date('Y') ?> <?= e(APP_LEGAL_NAME) ?>. All rights reserved.</span>
     <div class="bd-footer-legal">
-      <a href="<?= appUrl('contact') ?>">Terms of Engagement</a>
-      <a href="<?= appUrl('contact') ?>">Privacy &amp; Governance</a>
+      <a href="<?= appUrl('terms') ?>">Terms of Use</a>
+      <a href="<?= appUrl('privacy-policy') ?>">Privacy Policy</a>
       <a href="<?= appUrl('contact') ?>">Security Compliance</a>
       <a href="#top">Back to top <span aria-hidden="true">&uarr;</span></a>
     </div>
@@ -80,6 +80,7 @@ $practices = getPracticeAreas();
 <?php require_once __DIR__ . '/lead-popup.php'; ?>
 <script src="<?= getAssetUrl('assets/js/lead-popup.js') ?>?v=<?= (string) @filemtime(__DIR__ . '/../assets/js/lead-popup.js') ?>"></script>
 <script src="<?= getAssetUrl('assets/js/form-handler.js') ?>?v=<?= (string) @filemtime(__DIR__ . '/../assets/js/form-handler.js') ?>"></script>
+<script src="<?= getAssetUrl('assets/js/webmcp.js') ?>?v=<?= (string) @filemtime(__DIR__ . '/../assets/js/webmcp.js') ?>" data-endpoint="<?= e(appUrl('mcp')) ?>" defer></script>
 <?php if (!empty($bodyServiceSlug)): ?>
 <script src="<?= getAssetUrl('assets/js/services-interactive.js') ?>?v=<?= (string) @filemtime(__DIR__ . '/../assets/js/services-interactive.js') ?>"></script>
 <?php endif; ?>

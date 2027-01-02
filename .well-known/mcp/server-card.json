@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "name": "businessdoctor",
+  "version": "1.0.0",
+  "description": "Read-only information about BusinessDoctor: services, contact details and blog articles.",
+  "endpoint": "https://jeet.businesdoctor.com/mcp",
+  "serverInfo": { "name": "businessdoctor", "version": "1.0.0" },
+  "transport": { "type": "streamable-http", "endpoint": "https://jeet.businesdoctor.com/mcp" },
+  "capabilities": { "tools": {} }
+}

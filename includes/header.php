@@ -49,9 +49,11 @@ if (!empty($canonicalUrl)) {
     $canonicalUrl = $canonicalBase . '/' . ltrim($cleanPath, '/') . $canonicalParams;
 }
 // Ensure canonicalUrl uses clean URL without .php
-$canonicalUrl = preg_replace('/(?<!admin|api)\/(about|contact|audit|diagnostic|case-studies|insights|blog|testimonials)\.php(\b|\?|$)/', '/$1$2', $canonicalUrl);
+$canonicalUrl = preg_replace('/(?<!admin|api)\/(about|contact|audit|diagnostic|case-studies|insights|blog|testimonials|privacy-policy|terms)\.php(\b|\?|$)/', '/$1$2', $canonicalUrl);
 // Old services overview URLs -> canonical /service/digital-marketing-company-in-india
 $canonicalUrl = preg_replace('#(?<!/service)/(?:services(?:\.php)?|digital-marketing-company-in-india)(?=$|\?)#', '/service/digital-marketing-company-in-india', $canonicalUrl);
+require_once __DIR__ . '/agent-ready.php';
+serveAgentRepresentations($canonicalUrl);
 ?>
 <!DOCTYPE html>
 <html lang="en">

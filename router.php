@@ -188,6 +188,12 @@ if ($uri === '/case-studies' || $uri === '/case-studies/') {
 }
 
 // 8. Clean Core Public Pages (/about, /contact)
+foreach (['/mcp' => 'mcp.php', '/privacy-policy' => 'privacy-policy.php', '/terms' => 'terms.php'] as $route => $script) {
+    if ($uri === $route || $uri === $route . '/') {
+        require __DIR__ . '/' . $script;
+        exit;
+    }
+}
 if ($uri === '/testimonials' || $uri === '/testimonials/') {
     require __DIR__ . '/testimonials.php';
     exit;

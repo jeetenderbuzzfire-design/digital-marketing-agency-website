@@ -109,6 +109,11 @@ AddType text/markdown .md
     # redirect keeps the correct base path). Must stay ABOVE the generic service rules below.
     RewriteRule ^(?:service/digital-marketing-company-in-india|digital-marketing-company-in-india|services|services\.php|company|company-in-india)/?$ service/digital-marketing-company-in-india.php [L,QSA]
 
+    # MCP server and legal pages
+    RewriteRule ^mcp/?$ mcp.php [L,QSA]
+    RewriteRule ^privacy-policy/?$ privacy-policy.php [L,QSA]
+    RewriteRule ^terms/?$ terms.php [L,QSA]
+
     # Clean Testimonials URL: /testimonials -> testimonials.php
     RewriteRule ^testimonials/?$ testimonials.php [L,QSA]
 

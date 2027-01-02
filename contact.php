@@ -130,7 +130,7 @@ require_once __DIR__ . '/includes/header.php';
       </div>
     </div>
 
-    <form class="contact-form reveal-up" id="contact-form" action="api/submit-contact.php" method="POST">
+    <form class="contact-form reveal-up" id="contact-form" toolname="request_project_proposal" tooldescription="Fill in a project proposal request to BusinessDoctor. The visitor reviews and submits it." action="api/submit-contact.php" method="POST">
       <input type="hidden" name="csrf_token" value="<?= getCsrfToken() ?>">
       <div class="form-heading"><span>PROJECT SPECIFICATION</span><span>Fields marked * are required</span></div>
       <h2 class="bd-card-title">Request a Project Proposal</h2>
