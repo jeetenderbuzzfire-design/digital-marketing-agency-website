@@ -160,8 +160,29 @@ function bdExtraSchemas(string $pageKey): array
     return array_map(static fn(array $schema): array => ['@context' => 'https://schema.org'] + $schema, $extra);
 }
 
+/**
+ * Validators fold an entity that others point to by @id into the pointing item. Nested mentions of
+ * the company are written out without the @id, so Organization is listed as its own item.
+ */
+function bdInlineOrganization(array $node): array
+{
+    foreach ($node as $key => $value) {
+        if (!is_array($value)) {
+            continue;
+        }
+        if (str_ends_with((string) ($value['@id'] ?? ''), '/#organization')) {
+            $node[$key] = ['@type' => 'Organization', 'name' => APP_NAME, 'url' => BD_SCHEMA_BASE . '/',
+                'logo' => ['@type' => 'ImageObject', 'url' => BD_SCHEMA_BASE . '/assets/img/bdr_logo_transparent.png']];
+        } else {
+            $node[$key] = bdInlineOrganization($value);
+        }
+    }
+    return $node;
+}
+
 function bdSchemaScript(array $schema): string
 {
+    $schema = bdInlineOrganization($schema);
     return '<script type="application/ld+json">' . "\n"
         . json_encode($schema, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_HEX_TAG)
         . "\n  </script>";
