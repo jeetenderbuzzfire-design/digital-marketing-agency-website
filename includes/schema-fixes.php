@@ -70,6 +70,10 @@ function bdFixSchema(array $schema, string $pageKey, array $context): ?array
 
     $schema = bdCleanSchemaValues($schema);
 
+    if ($type === 'Organization') {
+        $schema['sameAs'] = array_values(array_unique(array_merge(array_values(APP_SOCIAL_PROFILES), $schema['sameAs'] ?? [])));
+    }
+
     if ($type === 'Organization' && str_contains($schema['description'] ?? '', 'enterprise digital transformation')) {
         $schema['description'] = BD_ORG_DESCRIPTION;
     }

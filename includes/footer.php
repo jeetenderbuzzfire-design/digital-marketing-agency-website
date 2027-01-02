@@ -23,6 +23,11 @@ $practices = getPracticeAreas();
         execute data-driven digital marketing, design distinctive brand systems, and scale multi-channel marketplace
         operations.
       </p>
+      <p class="bd-footer-social">
+        <?php foreach (APP_SOCIAL_PROFILES as $network => $profileUrl): ?>
+          <a href="<?= e($profileUrl) ?>" target="_blank" rel="me noopener" style="margin-right: 16px; font-weight: 600;"><?= e($network) ?></a>
+        <?php endforeach; ?>
+      </p>
       <p class="bd-footer-status"><span class="bd-status-dot" aria-hidden="true"></span>ENTERPRISE ENGINEERING &amp; DIGITAL OPERATIONS ACTIVE 24/7</p>
     </div>
 

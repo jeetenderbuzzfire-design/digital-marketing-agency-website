@@ -107,6 +107,13 @@ define('APP_WHATSAPP_NUMBER', getenv('APP_WHATSAPP_NUMBER') ?: '919999448988');
 define('APP_WHATSAPP_MESSAGE', getenv('APP_WHATSAPP_MESSAGE') ?: 'Hello BusinessDoctor, I would like to inquire about your enterprise IT and digital services.');
 define('APP_HEADQUARTERS', 'First Floor, Ram Dutt Enclave, B-16, Block D, Uttam Nagar East, Uttam Nagar, New Delhi, Delhi, 110059');
 
+// Official profiles: linked in the footer and listed as sameAs in the Organization schema
+define('APP_SOCIAL_PROFILES', [
+    'LinkedIn' => 'https://www.linkedin.com/company/businessdr',
+    'Instagram' => 'https://www.instagram.com/business__dr/',
+    'Facebook' => 'https://www.facebook.com/profile.php?id=61586489229342',
+]);
+
 // Base URL calculation (safe fallback for CLI & varied web servers)
 $envAppUrl = getenv('APP_URL');
 if (!empty($envAppUrl)) {
