@@ -70,6 +70,16 @@ function bdFixSchema(array $schema, string $pageKey, array $context): ?array
 
     $schema = bdCleanSchemaValues($schema);
 
+    // Breadcrumb "Services" step is shown as plain text: name only, no link
+    if ($type === 'BreadcrumbList') {
+        foreach ($schema['itemListElement'] ?? [] as $i => $crumb) {
+            if (($crumb['name'] ?? '') === 'Services Portfolio') {
+                $schema['itemListElement'][$i]['name'] = 'Services';
+                unset($schema['itemListElement'][$i]['item']);
+            }
+        }
+    }
+
     if ($type === 'Organization') {
         $schema['sameAs'] = array_values(array_unique(array_merge(array_values(APP_SOCIAL_PROFILES), $schema['sameAs'] ?? [])));
     }
