@@ -47,15 +47,6 @@ $pagesInventory = [
     ],
     [
         'section' => 'Institutional',
-        'title' => 'Services Hub & Disciplines',
-        'web_url' => '/service/digital-marketing-company-in-india',
-        'clean_md' => '/service/digital-marketing-company-in-india.md',
-        'source' => 'filesystem: service/digital-marketing-company-in-india.php',
-        'deps' => 'sitemap.xml, llms.txt',
-        'repo_file' => 'md/services.md',
-    ],
-    [
-        'section' => 'Institutional',
         'title' => 'Executive Advisory & Contact',
         'web_url' => '/contact',
         'clean_md' => '/contact.md',

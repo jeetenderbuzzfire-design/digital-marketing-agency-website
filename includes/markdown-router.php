@@ -22,6 +22,12 @@ class MarkdownRouter
         $parsedUrl = parse_url($uri);
         $path = $parsedUrl['path'] ?? '/';
 
+        // Site installed in a subfolder (local XAMPP): drop that prefix before matching routes
+        $basePath = rtrim(str_replace('\\', '/', dirname($_SERVER['SCRIPT_NAME'] ?? '')), '/.');
+        if ($basePath !== '' && str_starts_with($path, $basePath . '/')) {
+            $path = substr($path, strlen($basePath));
+        }
+
         // Parse query string parameters into an associative array
         $queryParams = [];
         if (!empty($parsedUrl['query'])) {
@@ -88,7 +94,7 @@ class MarkdownRouter
 
         // Block retired, index, .php.md, hidden dotfiles, and non-md-folder requests
         if ($cleanRoute === '/md' || $cleanRoute === '/md/index' || $cleanRoute === '/llms' || $path === '/llms.md'
-            || $cleanRoute === '/home' || $cleanRoute === '/' || $cleanRoute === '/index' || $path === '/home.md'
+            || $cleanRoute === '/home' || $cleanRoute === '/' || $cleanRoute === '/index' || $cleanRoute === '/services' || $path === '/home.md'
             || $path === '/md/home.md' || $path === '/.md' || str_ends_with($cleanRoute, '.php')
             || str_contains($path, '/.')) {
             self::sendNotFound("The requested Markdown document does not exist.");

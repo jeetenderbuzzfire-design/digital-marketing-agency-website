@@ -11,7 +11,7 @@ require_once dirname(__DIR__) . '/includes/db.php';
 require_once dirname(__DIR__) . '/includes/functions.php';
 
 // Canonical URL: /service/digital-marketing-company-in-india (this file has the same name).
-// Every other way of reaching this file (/services, /services.php, /company, /company-in-india,
+// Every other way of reaching this file (/company, /company-in-india,
 // /digital-marketing-company-in-india, a trailing slash or this .php file directly) gets a 301
 // to the canonical URL. Built with getServicesOverviewUrl(), so the local base path is kept.
 $canonicalUrl = getServicesOverviewUrl();

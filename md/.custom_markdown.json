@@ -1,15 +1,15 @@
 {
     "md/about.md": {
         "file": "md/about.md",
-        "title": "About our company / Business Doctor - Digital Marketing company in India",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "Business Doctor - Digital Marketing company in India",
+        "updated_at": "2027-01-02 11:04:06",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/case-studies.md": {
         "file": "md/case-studies.md",
-        "title": "Enterprise Case Studies & Verified Client Outcomes",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "Enterprise Execution. Documented Outcomes.",
+        "updated_at": "2027-01-02 11:04:05",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/case-studies/d2c-apparel-vital-infrastructure-overhaul.md": {
         "file": "md/case-studies/d2c-apparel-vital-infrastructure-overhaul.md",
@@ -31,105 +31,99 @@
     },
     "md/contact.md": {
         "file": "md/contact.md",
-        "title": "Executive Consultation & Inquiries",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "Let\u2019s Engineer Your Next Growth Breakthrough",
+        "updated_at": "2027-01-02 11:04:06",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/insights.md": {
         "file": "md/insights.md",
-        "title": "Blog & Technical Perspectives",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "Technical Blog. Strategic Frameworks.",
+        "updated_at": "2027-01-02 11:04:05",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/insights/brand-architecture-as-risk-mitigation.md": {
         "file": "md/insights/brand-architecture-as-risk-mitigation.md",
         "title": "Modern UI/UX Design as a Revenue Multiplier: Why Premium Design Eliminates Price Resistance",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "updated_at": "2027-01-02 11:04:12",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/insights/core-web-vitals-and-enterprise-valuation.md": {
         "file": "md/insights/core-web-vitals-and-enterprise-valuation.md",
         "title": "The Speed Advantage: How Sub-Second Load Times Drive Search Rankings and Sales",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "updated_at": "2027-01-02 11:04:12",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/insights/the-symptom-trap-why-ad-spend-fails-broken-funnels.md": {
         "file": "md/insights/the-symptom-trap-why-ad-spend-fails-broken-funnels.md",
         "title": "Why Increasing Ad Spend on a Slow, Broken Website Drains Your Marketing Budget",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "updated_at": "2027-01-02 11:04:13",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/insights/website-performance-issues-losing-customers.md": {
         "file": "md/insights/website-performance-issues-losing-customers.md",
-        "title": "7 Website Performance Issues That Cost You Customers",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
-    },
-    "md/services.md": {
-        "file": "md/services.md",
-        "title": "Digital Marketing Company in India That Turns Clicks Into Customers",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "Why Your Website Is Losing Customers: 7 Performance Issues You Should Fix",
+        "updated_at": "2027-01-02 11:04:11",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/services/ecommerce-management-company-in-india.md": {
         "file": "md/services/ecommerce-management-company-in-india.md",
-        "title": "Ecommerce Management",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "Ecommerce Management Company in India That Treats Your Store Like Its Own",
+        "updated_at": "2027-01-02 11:04:08",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/services/google-business-profile-company-in-india.md": {
         "file": "md/services/google-business-profile-company-in-india.md",
-        "title": "Google Business Profile Management",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "Google Business Profile Management Company in India for More Calls, Directions and Local Leads",
+        "updated_at": "2027-01-02 11:04:07",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/services/graphic-design-company-in-india.md": {
         "file": "md/services/graphic-design-company-in-india.md",
-        "title": "Graphic Design",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "Graphic Design Company in India That Turns Visuals Into Customers",
+        "updated_at": "2027-01-02 11:04:09",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/services/ppc-company-in-india.md": {
         "file": "md/services/ppc-company-in-india.md",
-        "title": "PPC / Paid Ads",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "PPC Company in India for High-ROAS Google, Meta and LinkedIn Ad Campaigns",
+        "updated_at": "2027-01-02 11:04:08",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/services/product-photography-company-in-india.md": {
         "file": "md/services/product-photography-company-in-india.md",
-        "title": "Product Photography",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "Product Photography Company in India That Turns Browsers Into Buyers",
+        "updated_at": "2027-01-02 11:04:11",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/services/seo-services-in-india.md": {
         "file": "md/services/seo-services-in-india.md",
-        "title": "SEO",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "SEO Company in India - Smarter Strategies, Stronger Results",
+        "updated_at": "2027-01-02 11:04:09",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/services/smo-company-in-india.md": {
         "file": "md/services/smo-company-in-india.md",
-        "title": "SMO",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "SMO Company in India That Turns Social Reach into Qualified Leads",
+        "updated_at": "2027-01-02 11:04:07",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/services/social-media-marketing-company-in-india.md": {
         "file": "md/services/social-media-marketing-company-in-india.md",
-        "title": "Social Media Marketing",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "Leading Social Media Marketing Company in India for High-ROI Social Media Growth",
+        "updated_at": "2027-01-02 11:04:10",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/services/video-editing-company-in-india.md": {
         "file": "md/services/video-editing-company-in-india.md",
-        "title": "Video Editing",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "Video Editing Company in India for High-Impact Brand and Ad Videos",
+        "updated_at": "2027-01-02 11:04:10",
+        "updated_by": "Regenerated from live HTML"
     },
     "md/services/web-development-company-in-india.md": {
         "file": "md/services/web-development-company-in-india.md",
-        "title": "Web Development",
-        "updated_at": "2026-12-01 06:29:47",
-        "updated_by": "User Custom Upload"
+        "title": "Website Development Company in India for High-Performance Websites and Enterprise Software",
+        "updated_at": "2027-01-02 11:04:10",
+        "updated_by": "Regenerated from live HTML"
     },
     "llms.txt": {
         "file": "llms.txt",

@@ -32,7 +32,6 @@ AddType text/markdown .md
 
     RewriteCond %{THE_REQUEST} \s/+(about|contact|case-studies)\.php[\s\?] [NC]
     RewriteRule ^(about|contact|case-studies)\.php$ /$1 [R=301,L]
-    # (/services.php is handled by service/digital-marketing-company-in-india.php, which 301-redirects to the clean URL)
 
     RewriteCond %{THE_REQUEST} \s/+(insights|blog)\.php[\s\?] [NC]
     RewriteRule ^(insights|blog)\.php$ /blog [R=301,L]
@@ -104,10 +103,10 @@ AddType text/markdown .md
     RewriteRule ^(?:service/)?seo-company-in-india/?$ /service/seo-services-in-india [R=301,L]
 
     # Services overview page: canonical /service/digital-marketing-company-in-india -> service/digital-marketing-company-in-india.php
-    # Legacy /services, /services.php, /company, /company-in-india and /digital-marketing-company-in-india
+    # Legacy /company, /company-in-india and /digital-marketing-company-in-india
     # reach the same file, which 301-redirects them to the canonical URL (done in PHP so the
     # redirect keeps the correct base path). Must stay ABOVE the generic service rules below.
-    RewriteRule ^(?:service/digital-marketing-company-in-india|digital-marketing-company-in-india|services|services\.php|company|company-in-india)/?$ service/digital-marketing-company-in-india.php [L,QSA]
+    RewriteRule ^(?:service/digital-marketing-company-in-india|digital-marketing-company-in-india|company|company-in-india)/?$ service/digital-marketing-company-in-india.php [L,QSA]
 
     # MCP server and legal pages
     RewriteRule ^mcp/?$ mcp.php [L,QSA]

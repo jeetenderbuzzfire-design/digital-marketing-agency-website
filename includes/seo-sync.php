@@ -932,7 +932,6 @@ MD;
                 $sLines[] = "## Hub Information & Digital Resources";
                 $sLines[] = "- **Canonical Web URL**: [{$baseUrl}/service/digital-marketing-company-in-india]({$baseUrl}/service/digital-marketing-company-in-india)";
                 $sLines[] = "- **Clean Markdown URL**: [{$baseUrl}/service/digital-marketing-company-in-india.md]({$baseUrl}/service/digital-marketing-company-in-india.md)";
-                $sLines[] = "- **Central Markdown URL**: [{$baseUrl}/md/services.md]({$baseUrl}/md/services.md)";
                 $sLines[] = "- **Master Markdown Index**: [{$baseUrl}/md]({$baseUrl}/md)";
                 $sLines[] = "- **Total Integrated Disciplines**: " . count($services) . " specialized practices";
                 $sLines[] = "";
@@ -1318,7 +1317,6 @@ MD;
         $lines[] = "";
         $lines[] = "- [Homepage Overview]({$baseUrl}/): Enterprise digital practice overview.";
         $lines[] = "- [Firm Profile & Practice]({$baseUrl}/md/about.md) ([Clean URL]({$baseUrl}/about.md) | [Web Page]({$baseUrl}/about)): Digital marketing practice and engineering ethos.";
-        $lines[] = "- [Services Overview Hub]({$baseUrl}/md/services.md) ([Clean URL]({$baseUrl}/service/digital-marketing-company-in-india.md) | [Web Page]({$baseUrl}/service/digital-marketing-company-in-india)): Multi-disciplinary capability catalog.";
         $lines[] = "- [Executive Advisory & Inquiries]({$baseUrl}/md/contact.md) ([Clean URL]({$baseUrl}/contact.md) | [Web Page]({$baseUrl}/contact)): Direct engagement and consulting channels.";
         $lines[] = "- [Technical Blog & Perspectives Catalog]({$baseUrl}/md/insights.md) ([Clean URL]({$baseUrl}/blog.md) | [Web Page]({$baseUrl}/blog)): Index of published technical essays.";
         $lines[] = "- [Enterprise Case Studies Catalog]({$baseUrl}/md/case-studies.md) ([Clean URL]({$baseUrl}/case-studies.md) | [Web Page]({$baseUrl}/case-studies)): Index of verified client turnarounds.";
@@ -1484,7 +1482,7 @@ MD;
         }
 
         // Static Pages & Section Catalogs (home.md and retired audit.md excluded)
-        $staticDocs = ['about', 'contact', 'services', 'insights', 'case-studies'];
+        $staticDocs = ['about', 'contact', 'insights', 'case-studies'];
         foreach ($staticDocs as $doc) {
             $rel = "md/{$doc}.md";
             if (self::isCustomMarkdown($rel)) {
@@ -1613,7 +1611,7 @@ MD;
                 'clean_md_url' => $cleanMd,
                 'repo_md_path' => "md/services/{$canonicalSlug}.md",
                 'generator' => 'SeoSyncEngine::generateServiceMarkdown',
-                'manifests' => ['sitemap.xml', 'llms.txt', 'md/services.md'],
+                'manifests' => ['sitemap.xml', 'llms.txt'],
                 'schemas' => ['Service', 'BreadcrumbList', 'Organization'],
             ];
         }

@@ -61,10 +61,6 @@ if (str_ends_with($uri, '.php') && !str_starts_with($uri, '/admin/') && !str_sta
         header("Location: /" . $qs, true, 301);
         exit;
     }
-    if ($uri === '/services.php') {
-        header("Location: /service/digital-marketing-company-in-india" . $qs, true, 301);
-        exit;
-    }
     if ($uri === '/service-detail.php') {
         $slug = trim($_GET['slug'] ?? '');
         if ($slug !== '') {
@@ -129,9 +125,9 @@ if ($uri !== '/' && file_exists($file) && !is_dir($file)) {
 }
 
 // 4. Services overview: canonical /service/digital-marketing-company-in-india (file service/digital-marketing-company-in-india.php).
-//    Legacy /services, /company, /company-in-india, /digital-marketing-company-in-india reach the same
+//    Legacy /company, /company-in-india, /digital-marketing-company-in-india reach the same
 //    file, which 301-redirects every non-canonical URL itself.
-if (preg_match('#^/(?:service/digital-marketing-company-in-india|digital-marketing-company-in-india|services|company-in-india|company)/?$#', $uri)) {
+if (preg_match('#^/(?:service/digital-marketing-company-in-india|digital-marketing-company-in-india|company-in-india|company)/?$#', $uri)) {
     require __DIR__ . '/service/digital-marketing-company-in-india.php';
     return true;
 }

@@ -1,4 +1,4 @@
-# Blog & Technical Perspectives
+# Technical Blog. Strategic Frameworks.
 
 * Original page: https://jeet.businesdoctor.com/blog
 * Page type: Blog listing
@@ -9,17 +9,11 @@ Practical engineering blueprints, Core Web Vitals breakdowns, and conversion opt
 
 ## Content
 
-ENGINEERING PERSPECTIVES & BLOG
-
-# Technical Blog. Strategic Frameworks.
+01 Engineering perspectives & blog
 
 Practical engineering blueprints, Core Web Vitals breakdowns, and conversion optimization strategies from our senior architects and digital strategists.
 
-[All](https://jeet.businesdoctor.com/blog) [Web & Digital Strategy](https://jeet.businesdoctor.com/blog?category=Web+%26+Digital+Strategy) [Web Development](https://jeet.businesdoctor.com/blog?category=Web+Development) [UI/UX & Branding](https://jeet.businesdoctor.com/blog?category=UI%2FUX+%26+Branding)
-
-[Why Your Website Is Losing Customers: 7 Performance Issues You Should Fix](https://jeet.businesdoctor.com/blog/website-performance-issues-losing-customers)
-
-FEATURED ARTICLE Web & Digital Strategy 6 min read ● Nov 10, 2026
+Featured Article · Web & Digital Strategy · 6 min read · Nov 10, 2026
 
 ## [Why Your Website Is Losing Customers: 7 Performance Issues You Should Fix](https://jeet.businesdoctor.com/blog/website-performance-issues-losing-customers)
 
@@ -27,17 +21,13 @@ Your website is often the first interaction a potential customer has with your b
 
 #Web Performance #Core Web Vitals #Conversion Optimization #Site Speed
 
-BusinessDoctor Editorial Team
-
-Digital Strategy & Web Development Consultant
+BU BusinessDoctor Editorial Team Digital Strategy & Web Development Consultant
 
 [Read Full Analysis](https://jeet.businesdoctor.com/blog/website-performance-issues-losing-customers)
 
-[Modern UI/UX Design as a Revenue Multiplier: Why Premium Design Eliminates Price Resistance](https://jeet.businesdoctor.com/blog/brand-architecture-as-risk-mitigation)
+[UI/UX & Branding](https://jeet.businesdoctor.com/blog/brand-architecture-as-risk-mitigation)
 
-UI/UX & Branding
-
-8 min read ● Nov 02, 2026
+8 min read · Nov 02, 2026
 
 ## [Modern UI/UX Design as a Revenue Multiplier: Why Premium Design Eliminates Price Resistance](https://jeet.businesdoctor.com/blog/brand-architecture-as-risk-mitigation)
 
@@ -45,17 +35,13 @@ Commoditized businesses compete on price and face low margins. How professional 
 
 #Brand Architecture #Digital Identity #Enterprise Risk
 
-Julian Montgomery
-
-Head of UI/UX & Brand Design
+JU Julian Montgomery Head of UI/UX & Brand Design
 
 [Read Article](https://jeet.businesdoctor.com/blog/brand-architecture-as-risk-mitigation)
 
-[The Speed Advantage: How Sub-Second Load Times Drive Search Rankings and Sales](https://jeet.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation)
+[Web Development](https://jeet.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation)
 
-Web Development
-
-5 min read ● Nov 02, 2026
+5 min read · Nov 02, 2026
 
 ## [The Speed Advantage: How Sub-Second Load Times Drive Search Rankings and Sales](https://jeet.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation)
 
@@ -63,17 +49,13 @@ Page speed is a major ranking factor for Google and a critical driver of user co
 
 #Core Web Vitals #Enterprise Valuation #Page Speed
 
-Kirsten Chen
-
-VP of Engineering
+KI Kirsten Chen VP of Engineering
 
 [Read Article](https://jeet.businesdoctor.com/blog/core-web-vitals-and-enterprise-valuation)
 
-[Why Increasing Ad Spend on a Slow, Broken Website Drains Your Marketing Budget](https://jeet.businesdoctor.com/blog/the-symptom-trap-why-ad-spend-fails-broken-funnels)
+[Web & Digital Strategy](https://jeet.businesdoctor.com/blog/the-symptom-trap-why-ad-spend-fails-broken-funnels)
 
-Web & Digital Strategy
-
-7 min read ● Nov 02, 2026
+7 min read · Nov 02, 2026
 
 ## [Why Increasing Ad Spend on a Slow, Broken Website Drains Your Marketing Budget](https://jeet.businesdoctor.com/blog/the-symptom-trap-why-ad-spend-fails-broken-funnels)
 
@@ -81,19 +63,23 @@ When customer acquisition costs rise, marketing agencies often suggest doubling 
 
 #Performance Marketing #Funnel Optimization #CAC Reduction
 
-Dr. Harrison Croft
-
-Managing Partner & Chief Solutions Officer
+DR Dr. Harrison Croft Managing Partner & Chief Solutions Officer
 
 [Read Article](https://jeet.businesdoctor.com/blog/the-symptom-trap-why-ad-spend-fails-broken-funnels)
 
-EXECUTIVE DIGITAL DISPATCH
+02 Executive digital dispatch
 
-### Bi-Weekly Engineering Blog
+## Bi-Weekly Engineering Blog
 
 Join technical executives receiving our private breakdowns on infrastructure scalability, Core Web Vitals, and conversion architecture.
 
-Subscribe
+TURN INSIGHTS INTO GROWTH
+
+## Ready to Put These Strategies Into Action?
+
+Partner with our senior engineering and digital marketing specialists to turn architectural insights into measurable revenue and performance gains.
+
+[Book a Free Consultation](https://jeet.businesdoctor.com/contact) [Explore All Services](https://jeet.businesdoctor.com/service/digital-marketing-company-in-india)
 
 ## Canonical URL
 
